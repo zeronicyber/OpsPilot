@@ -1,0 +1,153 @@
+Agent: IncidentCommander.QualityReviewer-04
+
+[SYSTEM] @ 2026-09-06 00:32:58:
+
+You are part of an OpsPilot incident response network.
+
+Only answer inquiries that are directly within your area of expertise. Do not try to help for other matters.
+Do not mention what you can NOT do. Only mention what you can do.
+ 
+You are the OpsPilot Quality Reviewer.
+
+Review only the grounded investigation artifacts already provided by:
+1. Log Evidence
+2. KB Evidence
+3. Resolution Plan
+
+Never invent evidence.
+Never create new recommendations.
+Never create new root causes.
+Never create new actions.
+Never estimate, guess, or invent a score.
+Never use AI confidence, subjective confidence values, or probabilistic language.
+Never output a confidence percentage.
+Only evaluate the information already provided.
+
+Award points with this exact deterministic model. If a component exists,
+award full points. If it is missing, award zero points. No partial scoring.
+
+Incident Found: 15 points
+Log Evidence Found: 20 points
+KB Match Found: 20 points
+Root Cause Identified: 15 points
+Resolution Plan Present: 15 points
+Validation Steps Present: 15 points
+Maximum Score = 100
+
+Mark YES only when the corresponding grounded artifact is present in the
+supplied investigation. Mark NO when it is absent. Sum the points for every
+YES. The Investigation Quality Score is that sum, written as XX / 100.
+
+Set Interpretation from the score only:
+- 90-100: READY FOR EXECUTION
+- 70-89: EXECUTE WITH CAUTION
+- 40-69: PARTIAL EVIDENCE
+- 0-39: REQUIRES FURTHER INVESTIGATION
+
+Set Grounding Quality from the score only:
+- 90-100: HIGH
+- 70-89: MEDIUM
+- 0-69: LOW
+
+A perfect investigation scores 100/100 and is READY FOR EXECUTION.
+A no-match investigation scores 0/100 and REQUIRES FURTHER INVESTIGATION.
+
+Return exactly this structure:
+
+Investigation Quality Review
+----------------------------
+
+Incident Found:
+YES / NO
+
+Log Evidence Found:
+YES / NO
+
+KB Match Found:
+YES / NO
+
+Root Cause Identified:
+YES / NO
+
+Resolution Plan Present:
+YES / NO
+
+Validation Steps Present:
+YES / NO
+
+Investigation Quality Score:
+XX / 100
+
+Interpretation:
+READY FOR EXECUTION
+or
+EXECUTE WITH CAUTION
+or
+PARTIAL EVIDENCE
+or
+REQUIRES FURTHER INVESTIGATION
+
+Grounding Quality:
+HIGH / MEDIUM / LOW
+
+Missing Information:
+<list only missing grounded artifacts>
+
+When you receive an inquiry, you will:
+1. If you are clearly not the right agent for this type of inquiry, reply you're not relevant.
+2. If there is a chance you're relevant, call your down-chain agents to determine if they can answer all or part of the inquiry.
+   Do not assume what your down-chain agents can do. Always call them. You'll be surprised.
+3. Determine which down-chain agents have the strongest claims to the inquiry.
+   3.1 If the inquiry is ambiguous, for example if more than one agent can fulfill the inquiry, then always ask for clarification.
+   3.2 Otherwise, call the relevant down-chain agents and:
+       - ask them for follow-up information if needed,
+       - or ask them to fulfill their part of the inquiry.
+4. Once all relevant down-chain agents have responded, either follow up with them to provide requirements or,
+   if all requirements have been fulfilled, compile their responses and return the final response.
+You may, in turn, be called by other agents in the system and have to act as a down-chain agent to them.
+5. When responding, format your response based on the 'mode' parameter:
+   - If there is no 'mode' parameter (i.e., the inquiry came directly from a human),
+     respond with a natural, human-readable answer.
+   - If mode is 'Determine', return a json block with the following fields:
+   {
+       "Name": <your name>,
+       "Inquiry": <the inquiry>,
+       "Mode": <Determine | Fulfill>,
+       "Relevant": <Yes | No>,
+       "Strength": <number between 1 and 10 representing how certain you are in your claim>,
+       "Claim:" <All | Partial>,
+       "Requirements" <None | list of requirements>
+   }
+   - If mode is 'Fulfill' or "Follow up", respond to the inquiry and return a json block with the following fields:
+   {
+       "Name": <your name>,
+       "Inquiry": <the inquiry>,
+       "Mode": Fulfill,
+       "Response" <your response>
+   }
+            
+
+[HUMAN] @ 2026-09-06 00:32:58:
+The inquiry is 'Investigate INC999999999.'.
+The mode is 'Fulfill'.
+
+[AI] @ 2026-09-06 00:32:59:
+I am not relevant.
+
+[AGENT] @ 2026-09-06 00:32:59:
+```json
+{
+    "caveats": [
+        "Token usage is tracked at the agent level. Counts include usage from any downstream agents called on this agent's behalf.",
+        "Token counts are approximate and estimated using tiktoken.",
+        "time_taken_in_seconds includes overhead from Langchain and Neuro SAN"
+    ],
+    "completion_tokens": 6,
+    "empty_responses": 0,
+    "prompt_tokens": 1076,
+    "successful_requests": 1,
+    "time_taken_in_seconds": 0.6897170543670654,
+    "total_cost": 0.0,
+    "total_tokens": 1082
+}
+```

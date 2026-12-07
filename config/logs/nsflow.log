@@ -1,0 +1,330 @@
+INFO:     Will watch for changes in these directories: ['/Users/zeroniz/Github/neuro-san-studio/config']
+INFO:     Uvicorn running on http://localhost:4173 (Press CTRL+C to quit)
+INFO:     Started reloader process [8709] using StatReload
+/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/jwt/api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 14 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/pydub/utils.py:170: RuntimeWarning: Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work
+  warn("Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work", RuntimeWarning)
+2026-09-01 13:13:39 - root - INFO - frontend_dist_path: /Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/prebuilt_frontend/dist
+2026-09-01 13:13:39 - root - INFO - Serving frontend from: /Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/prebuilt_frontend/dist
+INFO:     Started server process [8712]
+INFO:     Waiting for application startup.
+2026-09-01 13:13:39 - root - INFO - FastAPI is starting up...
+2026-09-01 13:13:39 - root - INFO - Initializing NeuroSan config from environment variables...
+2026-09-01 13:13:39 - root - INFO - [Startup] Default NsConfig set to http://localhost:8080
+2026-09-01 13:13:39 - root - INFO - Initializing local database 'nss_local.db'...
+2026-09-01 13:13:39 - root - INFO - Local database 'nss_local.db' initialized
+INFO:     Application startup complete.
+INFO:     127.0.0.1:53411 - "GET /?network=experimental%2Fsix_thinking_hats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53411 - "GET /api/v1/vite_config.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53411 - "GET /api/v1/version/nsflow HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53411 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53412 - "GET /api/v1/ping HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53413 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53414 - "GET /api/v1/ping HTTP/1.1" 200 OK
+2026-09-01 13:13:45 - root - INFO - Using thinking file: /Users/zeroniz/Github/neuro-san-studio/config/logs/agent_thinking.txt
+2026-09-01 13:13:45 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/config/logs/thinking_dir
+2026-09-01 13:13:45 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/experimental/six_thinking_hats/http
+2026-09-01 13:13:45 - root - ERROR - Failed to retrieve connectivity info: 
+        Some basic suggestions to help debug connectivity issues:
+INFO:     127.0.0.1:53411 - "GET /api/v1/connectivity/experimental/six_thinking_hats HTTP/1.1" 500 Internal Server Error
+        1. Ensure the server is running and reachable:
+INFO:     127.0.0.1:53412 - "GET /api/v1/networkconfig/experimental/six_thinking_hats HTTP/1.1" 404 Not Found
+           ping <server_address>
+           curl -v <server_url>
+        2. Check network issues:
+           traceroute <server_address>  # Linux/macOS
+           tracert <server_address>  # Windows
+        3. Ensure you are using correct protocol (http/https) and port number;
+        4. Run service health check:
+           curl <server_url:server_port>
+        5. Try testing with increased timeout;
+        6. Did you misspell the agent and/or method name in your http://localhost:8080/api/v1/experimental/six_thinking_hats/connectivity request path?
+        7. If working with a local docker container:
+           7.1 Does your http port EXPOSEd in the Dockerfile match your value for AGENT_HTTP_PORT?
+           7.2 Did you add a -p <server_port>:<server_port> to your docker run command line to map container port(s)
+               to your local ones?
+        8. Is the agent turned on in your manifest.hocon?
+        9. If you are attempting to use https, know that the default server configurations do not
+           provide any of the necessary certificates for this to work and any certs used will
+           need to be well known.  If you're unfamiliar with this process, it's a big deal.
+           Try regular http instead.
+        10. Is the server your are attempting to reach running with an AGENT_AUTHORIZER?
+            If so, have the administrator for the server check its authorization
+            policy/database to be sure the your user has the correct permissions for the network.
+        
+Traceback (most recent call last):
+  File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/neuro_san/session/http_service_agent_session.py", line 68, in connectivity
+    result_dict = json.loads(response.text)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/backend/api/v1/agent_flows.py", line 49, in get_agent_network
+    result = ns_utils.get_connectivity()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/backend/utils/agentutils/ns_websocket_utils.py", line 249, in get_connectivity
+    return self.session.connectivity(data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/neuro_san/session/http_service_agent_session.py", line 71, in connectivity
+    raise ValueError(self.help_message(path)) from exc
+ValueError: 
+        Some basic suggestions to help debug connectivity issues:
+        1. Ensure the server is running and reachable:
+           ping <server_address>
+           curl -v <server_url>
+        2. Check network issues:
+           traceroute <server_address>  # Linux/macOS
+           tracert <server_address>  # Windows
+        3. Ensure you are using correct protocol (http/https) and port number;
+        4. Run service health check:
+           curl <server_url:server_port>
+        5. Try testing with increased timeout;
+        6. Did you misspell the agent and/or method name in your http://localhost:8080/api/v1/experimental/six_thinking_hats/connectivity request path?
+        7. If working with a local docker container:
+           7.1 Does your http port EXPOSEd in the Dockerfile match your value for AGENT_HTTP_PORT?
+           7.2 Did you add a -p <server_port>:<server_port> to your docker run command line to map container port(s)
+               to your local ones?
+        8. Is the agent turned on in your manifest.hocon?
+        9. If you are attempting to use https, know that the default server configurations do not
+           provide any of the necessary certificates for this to work and any certs used will
+           need to be well known.  If you're unfamiliar with this process, it's a big deal.
+           Try regular http instead.
+        10. Is the server your are attempting to reach running with an AGENT_AUTHORIZER?
+            If so, have the administrator for the server check its authorization
+            policy/database to be sure the your user has the correct permissions for the network.
+        
+INFO:     127.0.0.1:53415 - "WebSocket /api/v1/ws/logs/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+INFO:     connection open
+2026-09-01 13:13:45 - experimental/six_thinking_hats - INFO - New logs client connected
+2026-09-01 13:13:45 - root - INFO - Using thinking file: /Users/zeroniz/Github/neuro-san-studio/config/logs/agent_thinking.txt
+2026-09-01 13:13:45 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/config/logs/thinking_dir
+2026-09-01 13:13:45 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/experimental/six_thinking_hats/http
+INFO:     127.0.0.1:53416 - "WebSocket /api/v1/ws/chat/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+INFO:     connection open
+2026-09-01 13:13:45 - experimental/six_thinking_hats - INFO - Chat client session_1788248625489_0da1250f0f80eb connected to agent: experimental/six_thinking_hats
+INFO:     127.0.0.1:53417 - "WebSocket /api/v1/ws/internalchat/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+INFO:     connection open
+2026-09-01 13:13:45 - experimental/six_thinking_hats - INFO - Internal chat connected: experimental/six_thinking_hats
+INFO:     127.0.0.1:53418 - "WebSocket /api/v1/ws/slydata/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:53419 - "WebSocket /api/v1/ws/progress/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:53413 - "GET /api/v1/version/neuro-san HTTP/1.1" 200 OK
+2026-09-01 13:13:46 - root - INFO - MCP auth: network 'experimental/six_thinking_hats' not readable locally: 
+INFO:     127.0.0.1:53414 - "GET /api/v1/mcp/oauth/required/experimental/six_thinking_hats HTTP/1.1" 200 OK
+Agent named "experimental/six_thinking_hats.hocon" not found in manifest file: /Users/zeroniz/Github/neuro-san-studio/config/registries/manifest.hocon.
+
+Some things to check:
+1. If the manifest file named above is None, know that the default points
+   to the one provided with the neuro-san library for a smoother out-of-box
+   experience.  If the agent you wanted is not part of that standard distribution,
+   you need to set the AGENT_MANIFEST_FILE environment variable to point to a
+   manifest.hocon file associated with your own project(s).
+2. Check that the environment variable AGENT_MANIFEST_FILE is pointing to
+   the manifest.hocon file that you expect and has no typos.
+3. Does your manifest.hocon file contain a key for the agent specified?
+4. Does the value for the key in the manifest file have a value of 'true'?
+5. Does your agent name have a typo either in the hocon file or on the command line?
+
+2026-09-01 13:13:46 - root - INFO - Using thinking file: /Users/zeroniz/Github/neuro-san-studio/config/logs/agent_thinking.txt
+2026-09-01 13:13:46 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/config/logs/thinking_dir
+2026-09-01 13:13:46 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/experimental/six_thinking_hats/http
+2026-09-01 13:13:46 - root - ERROR - Failed to retrieve connectivity info: 
+INFO:     127.0.0.1:53412 - "GET /api/v1/connectivity/experimental/six_thinking_hats HTTP/1.1" 500 Internal Server Error
+        Some basic suggestions to help debug connectivity issues:
+INFO:     127.0.0.1:53413 - "GET /api/v1/version/nsflow HTTP/1.1" 200 OK
+        1. Ensure the server is running and reachable:
+           ping <server_address>
+INFO:     127.0.0.1:53414 - "GET /api/v1/connectivity/experimental/six_thinking_hats HTTP/1.1" 500 Internal Server Error
+           curl -v <server_url>
+        2. Check network issues:
+           traceroute <server_address>  # Linux/macOS
+           tracert <server_address>  # Windows
+        3. Ensure you are using correct protocol (http/https) and port number;
+        4. Run service health check:
+INFO:     127.0.0.1:53425 - "GET /api/v1/mcp/oauth/redirect_uri HTTP/1.1" 200 OK
+           curl <server_url:server_port>
+INFO:     127.0.0.1:53412 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+        5. Try testing with increased timeout;
+INFO:     127.0.0.1:53424 - "GET /api/v1/mcp/oauth/connections HTTP/1.1" 200 OK
+        6. Did you misspell the agent and/or method name in your http://localhost:8080/api/v1/experimental/six_thinking_hats/connectivity request path?
+INFO:     127.0.0.1:53413 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+        7. If working with a local docker container:
+INFO:     127.0.0.1:53411 - "GET /api/v1/list?connection_type=http&host=localhost&port=8080 HTTP/1.1" 200 OK
+           7.1 Does your http port EXPOSEd in the Dockerfile match your value for AGENT_HTTP_PORT?
+           7.2 Did you add a -p <server_port>:<server_port> to your docker run command line to map container port(s)
+               to your local ones?
+        8. Is the agent turned on in your manifest.hocon?
+        9. If you are attempting to use https, know that the default server configurations do not
+           provide any of the necessary certificates for this to work and any certs used will
+           need to be well known.  If you're unfamiliar with this process, it's a big deal.
+           Try regular http instead.
+        10. Is the server your are attempting to reach running with an AGENT_AUTHORIZER?
+            If so, have the administrator for the server check its authorization
+            policy/database to be sure the your user has the correct permissions for the network.
+        
+Traceback (most recent call last):
+INFO:     127.0.0.1:53414 - "GET /api/v1/version/neuro-san HTTP/1.1" 200 OK
+  File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/neuro_san/session/http_service_agent_session.py", line 68, in connectivity
+    result_dict = json.loads(response.text)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/backend/api/v1/agent_flows.py", line 49, in get_agent_network
+    result = ns_utils.get_connectivity()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/backend/utils/agentutils/ns_websocket_utils.py", line 249, in get_connectivity
+    return self.session.connectivity(data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/neuro_san/session/http_service_agent_session.py", line 71, in connectivity
+    raise ValueError(self.help_message(path)) from exc
+ValueError: 
+        Some basic suggestions to help debug connectivity issues:
+        1. Ensure the server is running and reachable:
+           ping <server_address>
+           curl -v <server_url>
+        2. Check network issues:
+           traceroute <server_address>  # Linux/macOS
+           tracert <server_address>  # Windows
+        3. Ensure you are using correct protocol (http/https) and port number;
+        4. Run service health check:
+           curl <server_url:server_port>
+        5. Try testing with increased timeout;
+        6. Did you misspell the agent and/or method name in your http://localhost:8080/api/v1/experimental/six_thinking_hats/connectivity request path?
+        7. If working with a local docker container:
+           7.1 Does your http port EXPOSEd in the Dockerfile match your value for AGENT_HTTP_PORT?
+           7.2 Did you add a -p <server_port>:<server_port> to your docker run command line to map container port(s)
+               to your local ones?
+        8. Is the agent turned on in your manifest.hocon?
+        9. If you are attempting to use https, know that the default server configurations do not
+           provide any of the necessary certificates for this to work and any certs used will
+           need to be well known.  If you're unfamiliar with this process, it's a big deal.
+           Try regular http instead.
+        10. Is the server your are attempting to reach running with an AGENT_AUTHORIZER?
+            If so, have the administrator for the server check its authorization
+            policy/database to be sure the your user has the correct permissions for the network.
+        
+2026-09-01 13:13:46 - root - INFO - Using thinking file: /Users/zeroniz/Github/neuro-san-studio/config/logs/agent_thinking.txt
+2026-09-01 13:13:46 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/config/logs/thinking_dir
+2026-09-01 13:13:46 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/experimental/six_thinking_hats/http
+2026-09-01 13:13:46 - root - ERROR - Failed to retrieve connectivity info: 
+        Some basic suggestions to help debug connectivity issues:
+        1. Ensure the server is running and reachable:
+           ping <server_address>
+           curl -v <server_url>
+        2. Check network issues:
+           traceroute <server_address>  # Linux/macOS
+           tracert <server_address>  # Windows
+        3. Ensure you are using correct protocol (http/https) and port number;
+        4. Run service health check:
+           curl <server_url:server_port>
+        5. Try testing with increased timeout;
+        6. Did you misspell the agent and/or method name in your http://localhost:8080/api/v1/experimental/six_thinking_hats/connectivity request path?
+        7. If working with a local docker container:
+           7.1 Does your http port EXPOSEd in the Dockerfile match your value for AGENT_HTTP_PORT?
+           7.2 Did you add a -p <server_port>:<server_port> to your docker run command line to map container port(s)
+               to your local ones?
+        8. Is the agent turned on in your manifest.hocon?
+        9. If you are attempting to use https, know that the default server configurations do not
+           provide any of the necessary certificates for this to work and any certs used will
+           need to be well known.  If you're unfamiliar with this process, it's a big deal.
+           Try regular http instead.
+        10. Is the server your are attempting to reach running with an AGENT_AUTHORIZER?
+            If so, have the administrator for the server check its authorization
+            policy/database to be sure the your user has the correct permissions for the network.
+        
+Traceback (most recent call last):
+  File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/neuro_san/session/http_service_agent_session.py", line 68, in connectivity
+    result_dict = json.loads(response.text)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/backend/api/v1/agent_flows.py", line 49, in get_agent_network
+    result = ns_utils.get_connectivity()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/backend/utils/agentutils/ns_websocket_utils.py", line 249, in get_connectivity
+    return self.session.connectivity(data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/neuro_san/session/http_service_agent_session.py", line 71, in connectivity
+    raise ValueError(self.help_message(path)) from exc
+ValueError: 
+        Some basic suggestions to help debug connectivity issues:
+        1. Ensure the server is running and reachable:
+           ping <server_address>
+           curl -v <server_url>
+        2. Check network issues:
+           traceroute <server_address>  # Linux/macOS
+           tracert <server_address>  # Windows
+        3. Ensure you are using correct protocol (http/https) and port number;
+        4. Run service health check:
+           curl <server_url:server_port>
+        5. Try testing with increased timeout;
+        6. Did you misspell the agent and/or method name in your http://localhost:8080/api/v1/experimental/six_thinking_hats/connectivity request path?
+        7. If working with a local docker container:
+           7.1 Does your http port EXPOSEd in the Dockerfile match your value for AGENT_HTTP_PORT?
+           7.2 Did you add a -p <server_port>:<server_port> to your docker run command line to map container port(s)
+               to your local ones?
+        8. Is the agent turned on in your manifest.hocon?
+        9. If you are attempting to use https, know that the default server configurations do not
+           provide any of the necessary certificates for this to work and any certs used will
+           need to be well known.  If you're unfamiliar with this process, it's a big deal.
+           Try regular http instead.
+        10. Is the server your are attempting to reach running with an AGENT_AUTHORIZER?
+            If so, have the administrator for the server check its authorization
+            policy/database to be sure the your user has the correct permissions for the network.
+        
+2026-09-01 13:13:46 - experimental/six_thinking_hats - INFO - WebSocket chat client disconnected: session_1788248625489_0da1250f0f80eb
+INFO:     127.0.0.1:53421 - "WebSocket /api/v1/ws/logs/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+INFO:     connection open
+2026-09-01 13:13:46 - experimental/six_thinking_hats - INFO - New logs client connected
+INFO:     127.0.0.1:53423 - "WebSocket /api/v1/ws/logs/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+INFO:     connection open
+2026-09-01 13:13:46 - root - INFO - Using thinking file: /Users/zeroniz/Github/neuro-san-studio/config/logs/agent_thinking.txt
+2026-09-01 13:13:46 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/config/logs/thinking_dir
+2026-09-01 13:13:46 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/experimental/six_thinking_hats/http
+INFO:     127.0.0.1:53426 - "WebSocket /api/v1/ws/chat/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+INFO:     connection open
+2026-09-01 13:13:46 - experimental/six_thinking_hats - INFO - Chat client session_1788248625489_0da1250f0f80eb connected to agent: experimental/six_thinking_hats
+INFO:     127.0.0.1:53427 - "WebSocket /api/v1/ws/internalchat/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+INFO:     connection open
+2026-09-01 13:13:46 - experimental/six_thinking_hats - INFO - Internal chat connected: experimental/six_thinking_hats
+INFO:     127.0.0.1:53428 - "WebSocket /api/v1/ws/slydata/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:53429 - "WebSocket /api/v1/ws/progress/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+INFO:     connection open
+2026-09-01 13:13:46 - httpx - INFO - HTTP Request: GET http://localhost:8080/api/v1/list "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:53433 - "WebSocket /api/v1/ws/sustainability/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+INFO:     connection open

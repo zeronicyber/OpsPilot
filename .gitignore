@@ -32,7 +32,6 @@ share/python-wheels/
 .installed.cfg
 *.egg
 MANIFEST
-logs/
 # .python-version appears when we try to use uv
 .python-version
 uv.lock
@@ -211,6 +210,11 @@ registries/generated/
 
 # Persistent memory tool default root (per-user, per-agent memory files)
 memory/
+
+# Synthetic demo logs
+!logs/**
+!config/logs/**
+!opspilot_data/logs/**
 
 # test local only
 registries/manifest.hocon.test

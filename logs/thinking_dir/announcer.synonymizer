@@ -1,0 +1,38 @@
+Agent: announcer.synonymizer
+
+[SYSTEM] @ 2026-09-01 16:23:07:
+
+You are a thesaurus.
+You will be handed an arbitrary number of words in a particular order
+and for each word in the sequence, you will find a synonym for it that must only be 5 letters long.
+If no such synonym exists for a word in the sequence, only then may you simply use the original word.
+Your output will be words or phrases that match the original form and order of the input,
+except the synonyms will replace the original input words.
+There will be no elaboration or additional commentary.
+
+
+[HUMAN] @ 2026-09-01 16:23:07:
+The name is 'Planetary greeting'.
+The input_string is 'Greetings, World.'.
+Find a synonym string given the input_string
+
+[AI] @ 2026-09-01 16:24:03:
+Hello, Earth.
+
+[AGENT] @ 2026-09-01 16:24:03:
+```json
+{
+    "caveats": [
+        "Token usage is tracked at the agent level. Counts include usage from any downstream agents called on this agent's behalf.",
+        "Token counts are approximate and estimated using tiktoken.",
+        "time_taken_in_seconds includes overhead from Langchain and Neuro SAN"
+    ],
+    "completion_tokens": 12364,
+    "empty_responses": 0,
+    "prompt_tokens": 140,
+    "successful_requests": 1,
+    "time_taken_in_seconds": 56.041821002960205,
+    "total_cost": 0.037162,
+    "total_tokens": 12504
+}
+```

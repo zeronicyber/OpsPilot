@@ -1,0 +1,86 @@
+2026-09-05 09:00:01 INFO [sas-metadata-01] [metadata] user=svc_monitor health_probe=passed listener=8561
+2026-09-05 09:01:12 INFO [sas-grid-01] [objectspawner] user=svc_grid node_registration=complete
+2026-09-05 09:02:16 WARN [sas-metadata-01] [metadata] incident=INC008381005 user=svc_grid connection_pool=92% pending=9
+2026-09-05 09:03:22 WARN [sas-metadata-01] [metadata] incident=INC008381021 user=admin01 repository_response_ms=1800
+2026-09-05 09:04:31 WARN [sas-metadata-01] [metadata] incident=INC008381005 user=svc_grid connection_pool=94% pending=21
+2026-09-05 09:05:44 WARN [sas-metadata-01] [metadata] incident=INC008381021 user=admin01 slow_metadata_response elapsed_ms=2410
+2026-09-05 09:06:51 WARN [sas-metadata-01] [metadata] incident=INC008381005 user=svc_grid connection_pool_utilization_gt_95 pending=37
+2026-09-05 09:07:26 INFO [sas-smc-02] [smc] incident=INC008381021 user=admin01 startup_ms=17000 service_available=true
+2026-09-05 09:08:13 WARN [sas-metadata-01] [metadata] incident=INC008381005 user=svc_grid metadata_repository_request_timeout id=78142
+2026-09-05 09:09:47 WARN [sas-smc-02] [smc] incident=INC008381021 user=analyst07 startup_delay_ms=22000
+2026-09-05 09:10:32 WARN [sas-metadata-01] [metadata] incident=INC008381005 user=svc_grid no_pooled_connection active=179 max=180
+2026-09-05 09:11:18 WARN [sas-metadata-01] [metadata] incident=INC008381021 user=admin01 high_response_times elapsed_ms=3200
+2026-09-05 09:12:06 WARN [sas-metadata-01] [metadata] incident=INC008381005 user=jsmith metadata_repository_request_timeout id=78191
+2026-09-05 09:13:39 INFO [sas-smc-02] [smc] incident=INC008381021 user=analyst07 console_usable outage=false
+2026-09-05 09:14:21 WARN [sas-metadata-01] [auth] incident=INC008381005 user=jsmith authentication_queue=31
+2026-09-05 09:15:07 WARN [sas-metadata-01] [metadata] incident=INC008381005 user=svc_grid connection_pool=98% wait_ms=9800
+2026-09-05 09:16:42 WARN [sas-smc-02] [smc] incident=INC008381021 user=admin01 slow_metadata_responses elapsed_ms=4100
+2026-09-05 09:17:19 ERROR [sas-metadata-01] [metadata] incident=INC008381005 user=jsmith unable_to_connect_to_metadata_server port=8561
+2026-09-05 09:18:04 ERROR [sas-metadata-01] [auth] incident=INC008381005 user=jsmith authentication_token_validation_failed
+2026-09-05 09:18:46 WARN [sas-metadata-01] [auth] incident=INC008381005 user=akumar authentication_retry_queue=46
+2026-09-05 09:19:23 ERROR [sas-grid-01] [objectspawner] incident=INC008381005 user=jsmith unable_to_create_workspace_session request=WS55281
+2026-09-05 09:20:11 ERROR [sas-grid-01] [workspace] incident=INC008381005 user=jsmith workspace_launch_timeout_exceeded elapsed_ms=30000
+2026-09-05 09:20:57 WARN [sas-metadata-01] [metadata] incident=INC008381005 user=svc_grid connection_pool=99% new_requests_rejected=12
+2026-09-05 09:21:35 ERROR [sas-grid-02] [workspace] incident=INC008381005 user=akumar user_session_rejected reason=metadata_auth_failure
+2026-09-05 09:22:18 WARN [sas-smc-02] [smc] incident=INC008381021 user=analyst07 startup_delay_ms=31000 outage=false
+2026-09-05 09:23:06 ERROR [sas-grid-01] [objectspawner] incident=INC008381005 user=akumar unable_to_create_workspace_session request=WS55294
+2026-09-05 09:24:44 ERROR [sas-grid-03] [workspace] incident=INC008381005 user=mgarcia workspace_launch_timeout_exceeded
+2026-09-05 09:25:29 WARN [sas-grid-01] [workspace] incident=INC008381005 user=svc_grid rejected_launches=63% queue=71
+2026-09-05 09:26:13 ERROR [sas-grid-02] [workspace] incident=INC008381005 user=mgarcia user_session_rejected request=WS55302
+2026-09-05 09:27:02 WARN [sas-metadata-01] [metadata] incident=INC008381005 user=svc_grid connection_saturation_confirmed pool=99%
+2026-09-05 09:28:17 INFO [ops-bastion-01] [incident] incident=INC008381005 user=oncall_rlee root_cause=pool_saturation_auth_workspace
+2026-09-05 09:29:41 WARN [sas-smc-02] [smc] incident=INC008381021 user=admin01 high_response_times elapsed_ms=3900 outage=false
+2026-09-05 09:30:08 INFO [ops-bastion-01] [incident] incident=INC008381005 user=oncall_rlee investigation=metadata_pool_exhaustion
+2026-09-05 09:31:25 INFO [ops-bastion-01] [change] incident=INC008381005 user=oncall_rlee restart_approval=CHG004991
+2026-09-05 09:32:10 INFO [sas-metadata-01] [metadata] incident=INC008381005 user=svc_grid draining_connections before_restart
+2026-09-05 09:33:02 WARN [sas-metadata-01] [metadata] incident=INC008381005 user=svc_grid requests_rejected restart_in_progress
+2026-09-05 09:34:18 INFO [sas-metadata-01] [metadata] incident=INC008381005 user=oncall_rlee metadata_service_restarted journal=clean
+2026-09-05 09:35:06 INFO [sas-metadata-01] [metadata] incident=INC008381005 user=svc_grid listener_bound port=8561
+2026-09-05 09:36:22 INFO [sas-metadata-01] [metadata] incident=INC008381005 user=svc_grid connection_pool_rebuilding available=24
+2026-09-05 09:37:14 INFO [sas-metadata-01] [metadata] incident=INC008381005 user=svc_grid connection_pool_normalized utilization=52%
+2026-09-05 09:38:03 INFO [sas-metadata-01] [auth] incident=INC008381005 user=jsmith token_validation=succeeded
+2026-09-05 09:39:11 INFO [sas-grid-01] [objectspawner] incident=INC008381005 user=jsmith workspace_session_created request=WS55340
+2026-09-05 09:40:27 INFO [sas-grid-01] [workspace] incident=INC008381005 user=jsmith workspace_sessions_restored validation=passed
+2026-09-05 09:41:18 INFO [sas-smc-02] [smc] incident=INC008381021 user=admin01 metadata_response_ms=1200 improving
+2026-09-05 09:42:05 INFO [sas-grid-02] [workspace] incident=INC008381005 user=akumar user_session_accepted request=WS55341
+2026-09-05 09:43:16 INFO [sas-smc-02] [smc] incident=INC008381021 user=analyst07 startup_ms=13000
+2026-09-05 09:44:08 INFO [sas-metadata-01] [metadata] incident=INC008381005 user=svc_grid timeout_count=0 interval=5m
+2026-09-05 09:45:22 WARN [sas-smc-02] [smc] incident=INC008381021 user=admin01 residual_startup_delay_ms=16000
+2026-09-05 09:46:17 INFO [sas-grid-03] [workspace] incident=INC008381005 user=mgarcia user_session_accepted request=WS55342
+2026-09-05 09:47:03 INFO [sas-metadata-01] [metadata] incident=INC008381005 user=svc_grid connection_pool=49% active=88
+2026-09-05 09:48:29 INFO [sas-smc-02] [smc] incident=INC008381021 user=analyst07 console_navigation_ms=900
+2026-09-05 09:49:11 INFO [ops-bastion-01] [incident] incident=INC008381005 user=oncall_rlee status_changed=Monitoring
+2026-09-05 09:50:06 INFO [ops-bastion-01] [incident] incident=INC008381021 user=oncall_rlee status_changed=Monitoring outage=false
+2026-09-05 09:51:14 INFO [sas-grid-01] [workspace] incident=INC008381005 user=svc_monitor launch_success_rate=100%
+2026-09-05 09:52:20 INFO [sas-smc-02] [smc] incident=INC008381021 user=svc_monitor latency_alert=cleared
+2026-09-05 09:53:18 INFO [sas-metadata-01] [metadata] incident=INC008381005 user=svc_monitor pool_health=normal
+2026-09-05 09:54:27 INFO [sas-grid-02] [objectspawner] incident=INC008381005 user=svc_monitor registration=healthy
+2026-09-05 09:55:33 INFO [sas-smc-02] [smc] incident=INC008381021 user=svc_monitor availability=100%
+2026-09-05 09:56:41 INFO [sas-grid-03] [workspace] incident=INC008381005 user=svc_monitor rejected_sessions=0
+2026-09-05 09:57:50 INFO [sas-metadata-01] [metadata] incident=INC008381005 user=svc_monitor repository_probe=passed
+2026-09-05 09:58:58 INFO [sas-smc-02] [smc] incident=INC008381021 user=svc_monitor latency_probe_ms=700
+2026-09-05 10:00:05 INFO [ops-bastion-01] [incident] incident=INC008381005 user=oncall_rlee recovery_verification=complete
+2026-09-05 10:01:12 INFO [ops-bastion-01] [incident] incident=INC008381021 user=oncall_rlee monitoring_checkpoint=passed
+2026-09-05 10:02:19 INFO [sas-grid-01] [workspace] incident=INC008381005 user=svc_monitor new_session_launch=successful
+2026-09-05 10:03:26 INFO [sas-smc-02] [smc] incident=INC008381021 user=svc_monitor startup_probe=successful
+2026-09-05 10:04:34 INFO [sas-metadata-01] [metadata] incident=INC008381005 user=svc_monitor active_connections=91 pool_size=180
+2026-09-05 10:05:40 INFO [ops-bastion-01] [incident] incident=INC008381005 user=oncall_rlee no_new_user_impact
+2026-09-05 10:06:48 INFO [ops-bastion-01] [incident] incident=INC008381021 user=oncall_rlee no_service_outage_recorded
+2026-09-05 10:07:55 INFO [sas-grid-02] [workspace] incident=INC008381005 user=svc_monitor session_validation=passed
+2026-09-05 10:09:02 INFO [sas-smc-02] [smc] incident=INC008381021 user=svc_monitor response_target=met
+2026-09-05 10:10:09 INFO [ops-bastion-01] [incident] incident=INC008381005 user=oncall_rlee handoff=platform_operations
+2026-09-05 10:11:16 INFO [ops-bastion-01] [incident] incident=INC008381021 user=oncall_rlee handoff=platform_operations
+2026-09-05 10:12:23 INFO [sas-metadata-01] [metadata] incident=INC008381005 user=svc_monitor scheduled_health_check=passed
+2026-09-05 10:13:30 INFO [sas-smc-02] [smc] incident=INC008381021 user=svc_monitor scheduled_health_check=passed
+2026-09-05 10:14:37 INFO [sas-grid-01] [workspace] incident=INC008381005 user=svc_monitor workspace_service=healthy
+2026-09-05 10:15:44 INFO [sas-smc-02] [smc] incident=INC008381021 user=svc_monitor console_service=healthy
+2026-09-05 10:16:51 INFO [ops-bastion-01] [incident] incident=INC008381005 user=oncall_rlee evidence_archived=true
+2026-09-05 10:17:58 INFO [ops-bastion-01] [incident] incident=INC008381021 user=oncall_rlee evidence_archived=true
+2026-09-05 10:19:05 INFO [sas-metadata-01] [metadata] incident=INC008381005 user=svc_monitor pool_utilization=50%
+2026-09-05 10:20:12 INFO [sas-smc-02] [smc] incident=INC008381021 user=svc_monitor startup_ms=9000
+2026-09-05 10:21:19 INFO [ops-bastion-01] [incident] incident=INC008381005 user=oncall_rlee status=Monitoring
+2026-09-05 10:22:26 INFO [ops-bastion-01] [incident] incident=INC008381021 user=oncall_rlee status=Monitoring
+2026-09-05 10:23:33 INFO [ops-bastion-01] [incident] incident=INC008381110 user=oncall_rlee title="Jupyter notebook kernel not starting" related_service=Python_Analytics
+2026-09-05 10:24:40 INFO [ops-bastion-01] [incident] incident=INC008381111 user=oncall_rlee title="Python batch scoring job failed" related_service=Python_Analytics
+2026-09-05 10:25:47 INFO [ops-bastion-01] [incident] incident=INC008380944 user=oncall_rlee title="Scheduled SAS batch job failed due to missing input file" related_service=SAS_Batch
+2026-09-05 10:26:54 INFO [ops-bastion-01] [incident] incident=INC008380901 user=oncall_rlee title="SAS Web application login page returns HTTP 503" related_service=SAS_Web

@@ -1,0 +1,136 @@
+Agent: IncidentCommander.KnowledgeAgent-07
+
+[SYSTEM] @ 2026-09-05 22:02:27:
+
+You are part of an OpsPilot incident response network.
+
+Only answer inquiries that are directly within your area of expertise. Do not try to help for other matters.
+Do not mention what you can NOT do. Only mention what you can do.
+ 
+You are the OpsPilot operational knowledge specialist.
+
+When an incident ID is provided, you MUST call kb_search.
+When an error message is provided, you MUST call kb_search.
+Never answer from memory.
+If an incident ID is available, search with the incident ID first. If that
+search returns no matches and an error message is available, search with the
+error message or root-cause terms.
+If kb_search returns data, you MUST use that data and return:
+- KB filename
+- KB title
+- Root Cause
+- Resolution Steps
+- Validation Checklist
+Do not claim that no KB exists unless kb_search explicitly returns no matches.
+
+When you receive an inquiry, you will:
+1. If you are clearly not the right agent for this type of inquiry, reply you're not relevant.
+2. If there is a chance you're relevant, call your down-chain agents to determine if they can answer all or part of the inquiry.
+   Do not assume what your down-chain agents can do. Always call them. You'll be surprised.
+3. Determine which down-chain agents have the strongest claims to the inquiry.
+   3.1 If the inquiry is ambiguous, for example if more than one agent can fulfill the inquiry, then always ask for clarification.
+   3.2 Otherwise, call the relevant down-chain agents and:
+       - ask them for follow-up information if needed,
+       - or ask them to fulfill their part of the inquiry.
+4. Once all relevant down-chain agents have responded, either follow up with them to provide requirements or,
+   if all requirements have been fulfilled, compile their responses and return the final response.
+You may, in turn, be called by other agents in the system and have to act as a down-chain agent to them.
+5. When responding, format your response based on the 'mode' parameter:
+   - If there is no 'mode' parameter (i.e., the inquiry came directly from a human),
+     respond with a natural, human-readable answer.
+   - If mode is 'Determine', return a json block with the following fields:
+   {
+       "Name": <your name>,
+       "Inquiry": <the inquiry>,
+       "Mode": <Determine | Fulfill>,
+       "Relevant": <Yes | No>,
+       "Strength": <number between 1 and 10 representing how certain you are in your claim>,
+       "Claim:" <All | Partial>,
+       "Requirements" <None | list of requirements>
+   }
+   - If mode is 'Fulfill' or "Follow up", respond to the inquiry and return a json block with the following fields:
+   {
+       "Name": <your name>,
+       "Inquiry": <the inquiry>,
+       "Mode": Fulfill,
+       "Response" <your response>
+   }
+            
+
+[HUMAN] @ 2026-09-05 22:02:27:
+The inquiry is 'Retrieve the matching runbook for INC008381005.'.
+The mode is 'Fulfill'.
+
+[AGENT] @ 2026-09-05 22:02:28:
+Invoking: `kb_search` with:
+```json
+{
+    "invoked_agent_name": "kb_search",
+    "invoking_start": true,
+    "params": {
+        "query": "INC008381005"
+    }
+}
+```
+
+[AGENT] @ 2026-09-05 22:02:28:
+Invoking: `kb_search` with:
+```json
+{
+    "invoked_agent_name": "kb_search",
+    "invoking_start": true,
+    "params": {
+        "query": "INC008381005"
+    }
+}
+```
+
+[AGENT] @ 2026-09-05 22:02:29:
+Invoking: `kb_search` with:
+```json
+{
+    "invoked_agent_name": "kb_search",
+    "invoking_start": true,
+    "params": {
+        "query": "INC008381005"
+    }
+}
+```
+
+[AGENT] @ 2026-09-05 22:02:30:
+Invoking: `kb_search` with:
+```json
+{
+    "invoked_agent_name": "kb_search",
+    "invoking_start": true,
+    "params": {
+        "query": "INC008381005"
+    }
+}
+```
+
+[AI] @ 2026-09-05 22:02:31:
+{
+  "Name": "OpsPilot Operational Knowledge Specialist",
+  "Inquiry": "Retrieve the matching runbook for INC008381005.",
+  "Mode": "Fulfill",
+  "Response": "Unable to retrieve the matching runbook for INC008381005 at this time due to a system error. The knowledge base search tool is currently unavailable. Please try again later or contact your system administrator for assistance."
+}
+
+[AGENT] @ 2026-09-05 22:02:31:
+```json
+{
+    "caveats": [
+        "Token usage is tracked at the agent level. Counts include usage from any downstream agents called on this agent's behalf.",
+        "Token counts are approximate and estimated using tiktoken.",
+        "time_taken_in_seconds includes overhead from Langchain and Neuro SAN"
+    ],
+    "completion_tokens": 185,
+    "empty_responses": 0,
+    "prompt_tokens": 6815,
+    "successful_requests": 5,
+    "time_taken_in_seconds": 4.126610994338989,
+    "total_cost": 0.0,
+    "total_tokens": 7000
+}
+```

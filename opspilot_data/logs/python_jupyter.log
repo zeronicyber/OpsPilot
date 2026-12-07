@@ -1,0 +1,80 @@
+2026-09-05T07:00:01Z INFO [jupyter-gateway-01] [notebook] user=analyst01 notebook=churn_model.ipynb launch_requested
+2026-09-05T07:00:03Z INFO [jupyter-gateway-01] [auth] user=analyst01 session=nb-s-8821 authentication_success
+2026-09-05T07:00:05Z INFO [jupyter-kernel-02] [kernel] incident=INC008381110 user=analyst01 kernel_id=k-8821 environment=analytics-prod launch_requested
+2026-09-05T07:00:08Z INFO [jupyter-kernel-02] [container] incident=INC008381110 user=analyst01 host=jupyter-kernel-02 pod=nb-analyst01-7c4 scheduled
+2026-09-05T07:00:12Z WARN [jupyter-kernel-02] [environment] incident=INC008381110 user=analyst01 environment=analytics-prod validation_duration_ms=8400
+2026-09-05T07:00:16Z WARN [jupyter-kernel-02] [environment] incident=INC008381110 user=analyst01 python=/opt/conda/envs/analytics-prod/bin/python version=3.11.8
+2026-09-05T07:00:21Z WARN [jupyter-kernel-02] [packages] incident=INC008381110 user=analyst01 environment=analytics-prod ipykernel_metadata=missing
+2026-09-05T07:00:27Z WARN [jupyter-kernel-02] [packages] incident=INC008381110 user=analyst01 package_scan=dependency_lock_changed_by_update
+2026-09-05T07:00:34Z WARN [jupyter-gateway-01] [kernel] incident=INC008381110 user=analyst01 kernel_id=k-8821 startup_elapsed_ms=14000
+2026-09-05T07:00:41Z ERROR [jupyter-kernel-02] [python] incident=INC008381110 user=analyst01 python_interpreter_mismatch expected=3.10 actual=3.11.8
+2026-09-05T07:00:43Z ERROR [jupyter-kernel-02] [kernel] incident=INC008381110 user=analyst01 ipykernel_not_found environment=analytics-prod
+2026-09-05T07:00:46Z ERROR [jupyter-kernel-02] [kernel] incident=INC008381110 user=analyst01 kernel_startup_failed exit_code=127
+2026-09-05T07:00:49Z ERROR [jupyter-gateway-01] [notebook] incident=INC008381110 user=analyst01 notebook_unavailable kernel_id=k-8821
+2026-09-05T07:01:02Z WARN [jupyter-kernel-02] [container] incident=INC008381110 user=analyst01 pod=nb-analyst01-7c4 restart_count=1
+2026-09-05T07:01:15Z WARN [jupyter-gateway-01] [kernel] incident=INC008381110 user=analyst01 launch_retry=1
+2026-09-05T07:01:28Z ERROR [jupyter-kernel-02] [python] incident=INC008381110 user=analyst01 import_error=No_module_named_ipykernel
+2026-09-05T07:01:41Z INFO [ops-bastion-01] [incident] incident=INC008381110 user=oncall_mchen detection=kernel_not_starting
+2026-09-05T07:01:54Z INFO [ops-bastion-01] [incident] incident=INC008381110 user=oncall_mchen affected_users=18 affected_kernels=18
+2026-09-05T07:02:07Z WARN [jupyter-kernel-03] [environment] incident=INC008381110 user=analyst02 environment=analytics-prod ipykernel=absent
+2026-09-05T07:02:20Z INFO [ops-bastion-01] [investigation] incident=INC008381110 user=oncall_mchen compare_image=analytics-prod:2026.09
+2026-09-05T07:02:33Z INFO [registry-01] [image] incident=INC008381110 user=svc_jupyter image_digest=sha256:9a21f0
+2026-09-05T07:02:46Z WARN [registry-01] [image] incident=INC008381110 user=svc_jupyter environment_update=2026.09_packages_removed
+2026-09-05T07:02:59Z INFO [ops-bastion-01] [investigation] incident=INC008381110 user=oncall_mchen dependency_diff=ipykernel_removed
+2026-09-05T07:03:12Z INFO [ops-bastion-01] [investigation] incident=INC008381110 user=oncall_mchen root_cause=missing_ipykernel_after_environment_update
+2026-09-05T07:03:25Z WARN [jupyter-gateway-01] [kernel] incident=INC008381110 user=analyst03 queued_launches=12
+2026-09-05T07:03:38Z INFO [ops-bastion-01] [change] incident=INC008381110 user=oncall_mchen change=CHG005102 package_install_approved
+2026-09-05T07:03:51Z INFO [jupyter-kernel-02] [environment] incident=INC008381110 user=svc_jupyter environment=analytics-prod package_install_started
+2026-09-05T07:04:04Z INFO [jupyter-kernel-02] [packages] incident=INC008381110 user=svc_jupyter pip_install=ipykernel==6.29.5
+2026-09-05T07:04:17Z INFO [jupyter-kernel-02] [packages] incident=INC008381110 user=svc_jupyter dependency_resolve=complete
+2026-09-05T07:04:30Z INFO [jupyter-kernel-02] [packages] incident=INC008381110 user=svc_jupyter ipykernel_install=complete
+2026-09-05T07:04:43Z INFO [jupyter-kernel-02] [python] incident=INC008381110 user=svc_jupyter interpreter=/opt/conda/envs/analytics-prod/bin/python
+2026-09-05T07:04:56Z INFO [jupyter-kernel-02] [python] incident=INC008381110 user=svc_jupyter interpreter_version=3.11.8 validated
+2026-09-05T07:05:09Z WARN [jupyter-kernel-02] [kernel] incident=INC008381110 user=svc_jupyter old_process=pid-4412 terminating
+2026-09-05T07:05:22Z INFO [jupyter-kernel-02] [kernel] incident=INC008381110 user=svc_jupyter old_process=pid-4412 terminated
+2026-09-05T07:05:35Z INFO [jupyter-kernel-02] [kernel] incident=INC008381110 user=analyst01 kernel_id=k-8821 restart_requested
+2026-09-05T07:05:48Z INFO [jupyter-kernel-02] [kernel] incident=INC008381110 user=analyst01 kernel_id=k-8821 starting
+2026-09-05T07:06:01Z INFO [jupyter-kernel-02] [kernel] incident=INC008381110 user=analyst01 kernel_id=k-8821 ready
+2026-09-05T07:06:14Z INFO [jupyter-gateway-01] [notebook] incident=INC008381110 user=analyst01 websocket_status=101
+2026-09-05T07:06:27Z INFO [jupyter-kernel-02] [python] incident=INC008381110 user=analyst01 import_ipykernel=passed
+2026-09-05T07:06:40Z INFO [jupyter-kernel-02] [python] incident=INC008381110 user=analyst01 import_pandas=passed
+2026-09-05T07:06:53Z INFO [jupyter-kernel-02] [kernel] incident=INC008381110 user=analyst01 execution_probe=passed duration_ms=218
+2026-09-05T07:07:06Z INFO [ops-bastion-01] [incident] incident=INC008381110 user=oncall_mchen kernel_restart_successful kernel_id=k-8821
+2026-09-05T07:07:19Z INFO [jupyter-gateway-01] [notebook] incident=INC008381110 user=analyst02 notebook_available=true
+2026-09-05T07:07:32Z INFO [jupyter-kernel-03] [kernel] incident=INC008381110 user=analyst02 kernel_id=k-8822 ready
+2026-09-05T07:07:45Z INFO [jupyter-kernel-04] [kernel] incident=INC008381110 user=analyst03 kernel_id=k-8823 ready
+2026-09-05T07:07:58Z INFO [jupyter-gateway-01] [kernel] incident=INC008381110 user=svc_monitor launch_success_rate=100%
+2026-09-05T07:08:11Z WARN [jupyter-kernel-02] [container] incident=INC008381110 user=svc_jupyter stale_pods=3 cleanup_pending
+2026-09-05T07:08:24Z INFO [jupyter-kernel-02] [container] incident=INC008381110 user=svc_jupyter stale_pods=3 removed
+2026-09-05T07:08:37Z INFO [ops-bastion-01] [incident] incident=INC008381110 user=oncall_mchen affected_kernels_recovered=18
+2026-09-05T07:08:50Z INFO [jupyter-gateway-01] [auth] incident=INC008381110 user=analyst04 token_refresh=passed
+2026-09-05T07:09:03Z INFO [jupyter-kernel-02] [environment] incident=INC008381110 user=svc_monitor environment=analytics-prod immutable_image=true
+2026-09-05T07:09:16Z INFO [jupyter-kernel-02] [packages] incident=INC008381110 user=svc_monitor ipykernel_version=6.29.5
+2026-09-05T07:09:29Z INFO [ops-bastion-01] [incident] incident=INC008381110 user=oncall_mchen status=Monitoring
+2026-09-05T07:09:42Z INFO [jupyter-gateway-01] [notebook] incident=INC008381110 user=analyst01 cells_executed=24
+2026-09-05T07:09:55Z INFO [jupyter-kernel-02] [kernel] incident=INC008381110 user=svc_monitor restart_count=0
+2026-09-05T07:10:08Z INFO [ops-bastion-01] [incident] incident=INC008381110 user=oncall_mchen no_new_kernel_failures=true
+2026-09-05T07:10:21Z INFO [jupyter-gateway-01] [notebook] incident=INC008381110 user=svc_monitor save_probe=passed
+2026-09-05T07:10:34Z INFO [jupyter-kernel-02] [python] incident=INC008381110 user=svc_monitor dependency_validation=passed
+2026-09-05T07:10:47Z INFO [ops-bastion-01] [incident] incident=INC008381110 user=oncall_mchen resolution_recommendation=pin_ipykernel_in_image
+2026-09-05T07:11:00Z INFO [jupyter-kernel-02] [kernel] incident=INC008381110 user=svc_monitor health_probe=passed
+2026-09-05T07:11:13Z INFO [ops-bastion-01] [incident] incident=INC008381110 user=oncall_mchen incident_resolved=true
+2026-09-05T07:11:26Z INFO [jupyter-gateway-01] [notebook] incident=INC008381110 user=svc_monitor service_available=true
+2026-09-05T07:11:39Z INFO [ops-bastion-01] [incident] incident=INC008381110 user=oncall_mchen evidence_archived=true
+2026-09-05T07:11:52Z INFO [jupyter-kernel-02] [container] incident=INC008381110 user=svc_monitor readiness=healthy
+2026-09-05T07:12:05Z INFO [ops-bastion-01] [incident] incident=INC008381110 user=oncall_mchen monitoring_handoff=complete
+2026-09-05T07:12:18Z INFO [jupyter-kernel-02] [python] incident=INC008381110 user=svc_monitor environment_checksum=verified
+2026-09-05T07:12:31Z INFO [jupyter-gateway-01] [kernel] incident=INC008381110 user=svc_monitor launch_probe=passed
+2026-09-05T07:12:44Z INFO [ops-bastion-01] [incident] incident=INC008381110 user=oncall_mchen final_status=Resolved
+2026-09-05T07:12:57Z INFO [jupyter-kernel-02] [kernel] incident=INC008381110 user=svc_monitor final_heartbeat=healthy
+2026-09-05T07:13:10Z INFO [ops-bastion-01] [incident] incident=INC008381110 user=oncall_mchen closure_criteria_met=true
+2026-09-05T07:13:23Z INFO [jupyter-gateway-01] [notebook] incident=INC008381110 user=svc_monitor post_change_validation=passed
+2026-09-05T07:13:36Z INFO [ops-bastion-01] [incident] incident=INC008381110 user=oncall_mchen timeline_archived=true
+2026-09-05T07:13:49Z INFO [jupyter-kernel-02] [environment] incident=INC008381110 user=svc_monitor next_image_build=scheduled
+2026-09-05T07:14:02Z INFO [jupyter-gateway-01] [kernel] incident=INC008381110 user=svc_monitor kernel_launch_probe=passed
+2026-09-05T07:14:15Z INFO [jupyter-kernel-02] [packages] incident=INC008381110 user=svc_monitor ipykernel_import=healthy
+2026-09-05T07:14:28Z INFO [ops-bastion-01] [incident] incident=INC008381110 user=oncall_mchen post_change_review=scheduled
+2026-09-05T07:14:41Z INFO [jupyter-gateway-01] [notebook] incident=INC008381110 user=analyst05 notebook_launch=successful
+2026-09-05T07:14:54Z INFO [jupyter-kernel-02] [kernel] incident=INC008381110 user=svc_monitor active_kernels=24
+2026-09-05T07:15:07Z INFO [ops-bastion-01] [incident] incident=INC008381110 user=oncall_mchen user_impact=cleared
+2026-09-05T07:15:20Z INFO [jupyter-kernel-02] [environment] incident=INC008381110 user=svc_monitor package_lock=committed

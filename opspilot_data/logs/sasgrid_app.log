@@ -1,0 +1,6 @@
+2026-09-03T01:45:24Z ERROR ObjectSpawner unable to connect to sasmeta01:8561
+2026-09-03T01:45:24Z ERROR Workspace launch aborted
+2026-09-03T01:46:13Z ERROR Metadata connection failed
+2026-09-03T01:48:02Z WARN  Workspace launch failure rate reached 100%
+2026-09-03T01:52:25Z INFO  Metadata connection restored
+2026-09-03T01:52:28Z INFO  Workspace server launched successfully

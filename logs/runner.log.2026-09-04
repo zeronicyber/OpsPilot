@@ -1,0 +1,1063 @@
+2026-09-04 09:34:11 IST | INFO     | ProcessLogBridge:_ensure_root_configured:229 - Runner logging initialized (rich console enabled)
+2026-09-04 09:34:12 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Will watch for changes in these directories: ['/Users/zeroniz/Github/neuro-san-studio']
+2026-09-04 09:34:12 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Uvicorn running on http://localhost:4173 (Press CTRL+C to quit)
+2026-09-04 09:34:12 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Started reloader process [7010] using StatReload
+2026-09-04 09:34:22 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Loading plugin: ProcessLogBridgePlugin from module: neuro_san_studio.plugins.log_bridge.process_log_bridge_plugin
+2026-09-04 09:34:22 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Loaded plugin: ProcessLogBridgePlugin Plugin
+2026-09-04 09:34:22 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Initializing plugin: ProcessLogBridgePlugin Plugin
+2026-09-04 09:34:22 IST | INFO     | NeuroSan:_log:823 - NeuroSan - [ProcessLogBridgePlugin] Initializing (PID=7011)
+2026-09-04 09:34:22 IST | INFO     | NeuroSan:_log:823 - NeuroSan - [ProcessLogBridgePlugin] Initialized (PID=7011)
+2026-09-04 09:34:22 IST | INFO     | nsflow:_log:823 - nsflow - /Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/jwt/api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 14 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+2026-09-04 09:34:22 IST | INFO     | nsflow:_log:823 - nsflow -   return self._jws.encode(
+2026-09-04 09:34:22 IST | INFO     | nsflow:_log:823 - nsflow - /Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/pydub/utils.py:170: RuntimeWarning: Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work
+2026-09-04 09:34:22 IST | INFO     | nsflow:_log:823 - nsflow -   warn("Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work", RuntimeWarning)
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for basic/advanced_calculator.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/a2a_research_report.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/agentic_rag.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/agentspace_adapter.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/arxiv_retriever.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/brave_search.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/confluence_rag.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/gemini_image_generation.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/gmail.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/google_search.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/google_maps.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/mcp_bmi_streamable_http.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/openai_video_generation.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/pdf_rag.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/persistent_memory_mem0.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/visual_question_answering.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/wikipedia_rag.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for industry/insurance_agents.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for industry/intranet_agents.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for industry/intranet_agents_with_memory_routing.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for industry/keybank.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for industry/news_sentiment_analysis.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for industry/real_estate.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for experimental/kwik_agents.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for experimental/cruse_agent.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for experimental/conscious_agent.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for experimental/log_analysis_agents.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:23 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for agent_network_architect.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:34:25 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:25 - root - INFO - frontend_dist_path: /Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/prebuilt_frontend/dist
+2026-09-04 09:34:25 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:25 - root - INFO - Serving frontend from: /Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/prebuilt_frontend/dist
+2026-09-04 09:34:25 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Started server process [7014]
+2026-09-04 09:34:25 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Waiting for application startup.
+2026-09-04 09:34:25 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:25 - root - INFO - FastAPI is starting up...
+2026-09-04 09:34:25 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:25 - root - INFO - Initializing NeuroSan config from environment variables...
+2026-09-04 09:34:25 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:25 - root - INFO - [Startup] Default NsConfig set to http://localhost:8080
+2026-09-04 09:34:25 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:25 - root - INFO - Initializing local database 'nss_local.db'...
+2026-09-04 09:34:25 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:25 - root - INFO - Local database 'nss_local.db' initialized
+2026-09-04 09:34:25 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Application startup complete.
+2026-09-04 09:34:33 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52286 - "GET /apple-touch-icon-precomposed.png HTTP/1.1" 200 OK
+2026-09-04 09:34:33 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52287 - "GET /apple-touch-icon.png HTTP/1.1" 200 OK
+2026-09-04 09:34:33 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52288 - "GET /favicon.ico HTTP/1.1" 200 OK
+2026-09-04 09:34:35 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52279 - "GET / HTTP/1.1" 200 OK
+2026-09-04 09:34:35 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52292 - "GET /apple-touch-icon-precomposed.png HTTP/1.1" 200 OK
+2026-09-04 09:34:35 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52293 - "GET /apple-touch-icon.png HTTP/1.1" 200 OK
+2026-09-04 09:34:35 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52294 - "GET /favicon.ico HTTP/1.1" 200 OK
+2026-09-04 09:34:35 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52283 - "GET / HTTP/1.1" 200 OK
+2026-09-04 09:34:35 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52279 - "GET /vite.svg HTTP/1.1" 200 OK
+2026-09-04 09:34:35 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52283 - "GET /vite.svg HTTP/1.1" 200 OK
+2026-09-04 09:34:36 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52296 - "GET / HTTP/1.1" 200 OK
+2026-09-04 09:34:36 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52296 - "GET /assets/index.css HTTP/1.1" 304 Not Modified
+2026-09-04 09:34:36 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52296 - "GET /assets/index.js HTTP/1.1" 304 Not Modified
+2026-09-04 09:34:36 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52296 - "GET /apple-touch-icon-precomposed.png HTTP/1.1" 200 OK
+2026-09-04 09:34:36 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52300 - "GET /apple-touch-icon-precomposed.png HTTP/1.1" 200 OK
+2026-09-04 09:34:36 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52301 - "GET /apple-touch-icon.png HTTP/1.1" 200 OK
+2026-09-04 09:34:36 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52302 - "GET /favicon.ico HTTP/1.1" 200 OK
+2026-09-04 09:34:36 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52296 - "GET /vite.svg HTTP/1.1" 200 OK
+2026-09-04 09:34:37 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52301 - "GET /api/v1/vite_config.json HTTP/1.1" 200 OK
+2026-09-04 09:34:37 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52300 - "GET /apple-touch-icon.png HTTP/1.1" 200 OK
+2026-09-04 09:34:37 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52300 - "GET /vite.svg HTTP/1.1" 200 OK
+2026-09-04 09:34:37 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52300 - "GET /favicon.ico HTTP/1.1" 200 OK
+2026-09-04 09:34:38 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52302 - "GET /api/v1/version/nsflow HTTP/1.1" 200 OK
+2026-09-04 09:34:38 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52301 - "GET /api/v1/ping HTTP/1.1" 200 OK
+2026-09-04 09:34:38 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52296 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 09:34:38 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52302 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 09:34:38 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52309 - "GET /api/v1/ping HTTP/1.1" 200 OK
+2026-09-04 09:34:39 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52301 - "GET /api/v1/version/neuro-san HTTP/1.1" 200 OK
+2026-09-04 09:34:39 IST | ERROR    | nsflow:_log:819 - nsflow - 2026-09-04 09:34:39 - root - ERROR - Failed to retrieve concierge list: 503: NeuroSan server at localhost:8080 is not reachable
+2026-09-04 09:34:39 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52296 - "GET /api/v1/list?connection_type=http&host=localhost&port=8080 HTTP/1.1" 500 Internal Server Error
+2026-09-04 09:34:39 IST | ERROR    | nsflow:_log:819 - nsflow - Traceback (most recent call last):
+2026-09-04 09:34:39 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52302 - "GET /api/v1/version/nsflow HTTP/1.1" 200 OK
+2026-09-04 09:34:39 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/backend/api/v1/fastapi_concierge_endpoints.py", line 45, in get_concierge_list
+2026-09-04 09:34:39 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52301 - "GET /api/v1/mcp/oauth/redirect_uri HTTP/1.1" 200 OK
+2026-09-04 09:34:39 IST | INFO     | nsflow:_log:823 - nsflow -     result = await ns_concierge_utils.list_concierge(metadata)
+2026-09-04 09:34:39 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52309 - "GET /api/v1/mcp/oauth/connections HTTP/1.1" 200 OK
+2026-09-04 09:34:39 IST | INFO     | nsflow:_log:823 - nsflow -              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-04 09:34:39 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52310 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 09:34:39 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/backend/utils/agentutils/ns_concierge_utils.py", line 82, in list_concierge
+2026-09-04 09:34:39 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52311 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 09:34:39 IST | INFO     | nsflow:_log:823 - nsflow -     raise HTTPException(
+2026-09-04 09:34:39 IST | INFO     | nsflow:_log:823 - nsflow - fastapi.exceptions.HTTPException: 503: NeuroSan server at localhost:8080 is not reachable
+2026-09-04 09:34:39 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52296 - "GET /api/v1/version/neuro-san HTTP/1.1" 200 OK
+2026-09-04 09:34:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52316 - "GET / HTTP/1.1" 200 OK
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon restored in 23.62 seconds.
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Reading ./logging.hocon
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan - GIL state at server startup:  standard CPython build (GIL always enabled). CPython 3.12.0.  PYTHON_GIL=unset
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Using Authorizer: neuro_san.service.authorization.null.always_yes_authorizer.AlwaysYesAuthorizer
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan - >>>>>>>>>>>> Enabling MCP service...
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/ddgs_search to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/ddgs_search (6174 bytes): 4477611488
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/carmax to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/carmax (99854 bytes): 4477689232
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/opspilot to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52318 - "GET /apple-touch-icon-precomposed.png HTTP/1.1" 200 OK
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/opspilot (14815 bytes): 4477694896
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/wolfram_mcp to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/wolfram_mcp (5315 bytes): 4475518272
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/agent_network_html_creator to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/agent_network_html_creator (6052 bytes): 4477610288
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/you_search_free to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/you_search_free (5441 bytes): 4477385952
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/pii_middleware to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/pii_middleware (4993 bytes): 4477381728
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/retail_ops_and_customer_service to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/retail_ops_and_customer_service (48384 bytes): 4477812560
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/cpg_agents to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/cpg_agents (72574 bytes): 4477808192
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/job_guessing_skill to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/job_guessing_skill (5437 bytes): 4477608272
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd_llm_fallbacks to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd_llm_fallbacks (5830 bytes): 4477381536
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/openai_code_interpreter to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/openai_code_interpreter (7130 bytes): 4477609424
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent experimental/mdap_decomposer to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent experimental/mdap_decomposer (23133 bytes): 4478240576
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent agent_network_test_generator to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52316 - "GET /api/v1/vite_config.json HTTP/1.1" 200 OK
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent agent_network_test_generator (49611 bytes): 4477688560
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/coding_assistant to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/coding_assistant (13262 bytes): 4477605200
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/therapy_vignette_supervisors to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/therapy_vignette_supervisors (28421 bytes): 4477614032
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/banking_ops to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/banking_ops (69739 bytes): 4477612592
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd_pro_local to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd_pro_local (7155 bytes): 4477381824
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/telco_network_support to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/telco_network_support (58854 bytes): 4477682320
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/internal_communication_skill to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/internal_communication_skill (5484 bytes): 4477607744
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/airline_policy to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/airline_policy (139047 bytes): 4477694944
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent experimental/copy_cat to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent experimental/copy_cat (11699 bytes): 4477684336
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent agent_network_designer to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent agent_network_designer (28527 bytes): 4477614848
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/openai_web_search to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/openai_web_search (7120 bytes): 4477614656
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/coffee_finder to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/coffee_finder (27475 bytes): 4477381584
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd (6122 bytes): 4477603184
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/anthropic_code_execution to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/anthropic_code_execution (7212 bytes): 4477605728
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/airline_policy_web_search to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/airline_policy_web_search (192062 bytes): 4477683136
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd_pro_sly to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd_pro_sly (7112 bytes): 4477600208
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/book_recommender_multiple_llm_configs to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/book_recommender_multiple_llm_configs (27311 bytes): 4477601600
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/smart_home to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/smart_home (47828 bytes): 4477612064
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/wikimedia_search to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/wikimedia_search (13995 bytes): 4477695808
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/you_search to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/you_search (7998 bytes): 4477611152
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/macys to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/macys (200334 bytes): 4477687504
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/coffee_finder_advanced to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/coffee_finder_advanced (45616 bytes): 4477608320
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd_local to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd_local (4749 bytes): 4477381776
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/anthropic_web_search to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/anthropic_web_search (7165 bytes): 4477607168
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/google_workspace to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/google_workspace (14137 bytes): 4477609712
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/internet_info_gatherer to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/internet_info_gatherer (8444 bytes): 4477696624
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/openai_image_generation to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/openai_image_generation (7350 bytes): 4477610624
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/hello_world to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/hello_world (8148 bytes): 4477602992
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/now_agents to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/now_agents (13119 bytes): 4477386000
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/expedia to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/expedia (118946 bytes): 4477683664
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/consumer_decision_assistant to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/consumer_decision_assistant (198786 bytes): 4478063472
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/airbnb to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/airbnb (81782 bytes): 4477686592
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd_pro to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd_pro (9779 bytes): 4477604480
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/persistent_memory_local to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/persistent_memory_local (8090 bytes): 4477609952
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/intranet_agents_with_tools to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/intranet_agents_with_tools (134262 bytes): 4477683472
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/telco_network_orchestration to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/telco_network_orchestration (103643 bytes): 4477614944
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/LinkedInJobSeekerSupportNetwork to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/LinkedInJobSeekerSupportNetwork (50986 bytes): 4477684192
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent experimental/six_thinking_hats to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent experimental/six_thinking_hats (17208 bytes): 4477684240
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/insurance_underwriting_agents to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/insurance_underwriting_agents (155086 bytes): 4478068080
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd_pro_sly_local to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd_pro_sly_local (7990 bytes): 4477385520
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/agentforce to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/agentforce (8818 bytes): 4477610864
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/booking to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/booking (121292 bytes): 4477615184
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent agent_network_editor to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent agent_network_editor (37133 bytes): 4477615088
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent agent_network_instructions_editor to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent agent_network_instructions_editor (28239 bytes): 4477687984
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent experimental/cruse_widget_agent to allowed http service list
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent experimental/cruse_widget_agent (14997 bytes): 4477686928
+2026-09-04 09:34:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52318 - "GET /apple-touch-icon.png HTTP/1.1" 200 OK
+2026-09-04 09:34:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent experimental/cruse_theme_agent to allowed http service list
+2026-09-04 09:34:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent experimental/cruse_theme_agent (27892 bytes): 4478240480
+2026-09-04 09:34:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent agent_network_query_generator to allowed http service list
+2026-09-04 09:34:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent agent_network_query_generator (10072 bytes): 4477615712
+2026-09-04 09:34:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting 1 worker processes (worker_id=0, pid=7011)
+2026-09-04 09:34:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: HTTP server is running 1 instances on port 8080 with backlog 128
+2026-09-04 09:34:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: HTTP server idle connections timeout: 3600 seconds
+2026-09-04 09:34:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: HTTP server is shutting down after 1003025 requests
+2026-09-04 09:34:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: MCP server is running protocol 2025-06-18
+2026-09-04 09:34:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting StorageWatcher with 5 seconds period
+2026-09-04 09:34:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting RegistryStorageUpdater for ['/Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon'] with 5 seconds period
+2026-09-04 09:34:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Registry polling watchdog started on: /Users/zeroniz/Github/neuro-san-studio/registries for manifest ['/Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon'] with polling every 1 sec
+2026-09-04 09:34:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting TempNetworkStorageUpdater
+2026-09-04 09:34:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Waiting for new queues to be added for processing
+2026-09-04 09:34:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting EventWorkMonitor with 0.500000 seconds period
+2026-09-04 09:34:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting PeriodicEventInitiator with 1.000000 seconds period
+2026-09-04 09:34:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Found 0 periodic agent interactions
+2026-09-04 09:34:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: HealthProbeServer started on port 8081
+2026-09-04 09:34:47 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52316 - "GET /api/v1/version/nsflow HTTP/1.1" 200 OK
+2026-09-04 09:34:47 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52316 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 09:34:47 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52319 - "GET /api/v1/ping HTTP/1.1" 200 OK
+2026-09-04 09:34:47 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52321 - "GET /api/v1/ping HTTP/1.1" 200 OK
+2026-09-04 09:34:47 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52320 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 09:34:47 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52318 - "GET /vite.svg HTTP/1.1" 200 OK
+2026-09-04 09:34:47 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52316 - "GET /api/v1/version/neuro-san HTTP/1.1" 200 OK
+2026-09-04 09:34:47 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52321 - "GET /api/v1/version/nsflow HTTP/1.1" 200 OK
+2026-09-04 09:34:47 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52316 - "GET /api/v1/mcp/oauth/redirect_uri HTTP/1.1" 200 OK
+2026-09-04 09:34:47 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52318 - "GET /favicon.ico HTTP/1.1" 200 OK
+2026-09-04 09:34:47 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52320 - "GET /api/v1/mcp/oauth/connections HTTP/1.1" 200 OK
+2026-09-04 09:34:47 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52321 - "GET /api/v1/version/neuro-san HTTP/1.1" 200 OK
+2026-09-04 09:34:47 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52323 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 09:34:47 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52324 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 09:34:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Start /api/v1/list
+2026-09-04 09:34:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 200 GET /api/v1/list (::1) 7.37ms
+2026-09-04 09:34:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Finish /api/v1/list
+2026-09-04 09:34:47 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:47 - httpx - INFO - HTTP Request: GET http://localhost:8080/api/v1/list "HTTP/1.1 200 OK"
+2026-09-04 09:34:47 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52319 - "GET /api/v1/list?connection_type=http&host=localhost&port=8080 HTTP/1.1" 200 OK
+2026-09-04 09:34:55 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:55 - root - INFO - Using thinking file: /tmp/agent_thinking.txt
+2026-09-04 09:34:55 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:55 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/logs/thinking_dir
+2026-09-04 09:34:55 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:55 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/basic/opspilot/http
+2026-09-04 09:34:57 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Start basic/opspilot/connectivity
+2026-09-04 09:34:57 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Received a basic/opspilot.Connectivity request for connectivity request
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52328 - "GET /api/v1/connectivity/basic/opspilot HTTP/1.1" 200 OK
+2026-09-04 09:34:57 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Agent network 'basic/opspilot' (ID: 4477694896) used for operation: connectivity
+2026-09-04 09:34:57 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Done with basic/opspilot.Connectivity request for connectivity request
+2026-09-04 09:34:57 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 200 GET /api/v1/basic/opspilot/connectivity (::1) 1532.72ms
+2026-09-04 09:34:57 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Finish basic/opspilot/connectivity
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52327 - "GET /api/v1/mcp/oauth/required/basic/opspilot HTTP/1.1" 200 OK
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52329 - "WebSocket /api/v1/ws/logs/basic/opspilot/session_1788494686696_c77a990d51dd4d" [accepted]
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 09:34:57 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Start basic/opspilot/connectivity
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:57 - basic/opspilot - INFO - New logs client connected
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52331 - "GET /api/v1/connectivity/basic/opspilot HTTP/1.1" 200 OK
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52330 - "WebSocket /api/v1/ws/logs/basic/opspilot/session_1788494686696_c77a990d51dd4d" [accepted]
+2026-09-04 09:34:57 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Received a basic/opspilot.Connectivity request for connectivity request
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52332 - "GET /api/v1/networkconfig/basic/opspilot HTTP/1.1" 404 Not Found
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:57 - root - INFO - Using thinking file: /tmp/agent_thinking.txt
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:57 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/logs/thinking_dir
+2026-09-04 09:34:57 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Agent network 'basic/opspilot' (ID: 4477694896) used for operation: connectivity
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:57 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/basic/opspilot/http
+2026-09-04 09:34:57 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Done with basic/opspilot.Connectivity request for connectivity request
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:57 - root - INFO - Using thinking file: /tmp/agent_thinking.txt
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:57 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/logs/thinking_dir
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:57 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/basic/opspilot/http
+2026-09-04 09:34:57 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 200 GET /api/v1/basic/opspilot/connectivity (::1) 1.61ms
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52333 - "WebSocket /api/v1/ws/chat/basic/opspilot/session_1788494686696_c77a990d51dd4d" [accepted]
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:57 - basic/opspilot - INFO - Chat client session_1788494686696_c77a990d51dd4d connected to agent: basic/opspilot
+2026-09-04 09:34:57 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Finish basic/opspilot/connectivity
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52334 - "WebSocket /api/v1/ws/internalchat/basic/opspilot/session_1788494686696_c77a990d51dd4d" [accepted]
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:57 - basic/opspilot - INFO - Internal chat connected: basic/opspilot
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52335 - "WebSocket /api/v1/ws/slydata/basic/opspilot/session_1788494686696_c77a990d51dd4d" [accepted]
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52336 - "WebSocket /api/v1/ws/progress/basic/opspilot/session_1788494686696_c77a990d51dd4d" [accepted]
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52339 - "WebSocket /api/v1/ws/sustainability/basic/opspilot/session_1788494686696_c77a990d51dd4d" [accepted]
+2026-09-04 09:34:57 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 09:34:58 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Start basic/opspilot/streaming_chat
+2026-09-04 09:34:58 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Received a basic/opspilot.StreamingChat request for 'What all can you help us with?'
+2026-09-04 09:34:58 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Agent network 'basic/opspilot' (ID: 4477694896) used for operation: streaming_chat
+2026-09-04 09:34:59 IST | ERROR    | NeuroSan:_log:819 - NeuroSan - {"message": "Got exception in  RunContextRunnable. Error: Error response 429 while fetching https://api.mistral.ai/v1/chat/completions: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}", "user_id": "zeroniz", "Timestamp": "2026-09-04T09:34:59.626861", "source": "HttpServer", "message_type": "Error", "request_id": "request-4"}
+2026-09-04 09:34:59 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:59 - basic/opspilot - INFO - {'otrace': ['IncidentCommander'], 'text': None}
+2026-09-04 09:34:59 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:59 - basic/opspilot - INFO - {'otrace': ['IncidentCommander'], 'text': ''}
+2026-09-04 09:34:59 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:59 - basic/opspilot - INFO - {'otrace': ['IncidentCommander'], 'text': ''}
+2026-09-04 09:34:59 IST | INFO     | nsflow:_log:823 - nsflow: {"type": "AI", "text": "Error from IncidentCommander: Agent stopped due to exception Error response 429 while fetching https://api.mistral.ai/v1/chat/completions: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}"}
+2026-09-04 09:34:59 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:34:59 - basic/opspilot - INFO - Streaming chat finished for client: session_1788494686696_c77a990d51dd4d
+2026-09-04 09:34:59 IST | INFO     | NeuroSan:_log:823 - NeuroSan: Rate limit exceeded
+2026-09-04 09:34:59 IST | ERROR    | NeuroSan:_log:819 - NeuroSan - {"message": "Traceback (most recent call last): File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/neuro_san/internals/run_context/langchain/core/run_context_runnable.py", line 223, in invoke_agent_chain chain_result: Dict[str, Any] = await self.agent_chain.ainvoke(input=inputs, config=runnable_config) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/pregel/main.py", line 4090, in ainvoke async for chunk in self.astream( File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/pregel/main.py", line 3440, in astream async for _ in runner.atick( File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/pregel/_runner.py", line 396, in atick await arun_with_retry( File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/pregel/_retry.py", line 744, in arun_with_retry return await task.proc.ainvoke(task.input, config) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 756, in ainvoke input = await asyncio.create_task( ^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 522, in ainvoke ret = await self.afunc(*args, **kwargs) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain/agents/factory.py", line 1534, in amodel_node model_response = await _execute_model_async(request) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain/agents/factory.py", line 1505, in _execute_model_async output = await model_.ainvoke(messages) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_core/runnables/base.py", line 6027, in ainvoke return await self.bound.ainvoke( ^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 500, in ainvoke llm_result = await self.agenerate_prompt( ^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 1877, in agenerate_prompt return await self.agenerate( ^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 1835, in agenerate raise exceptions[0] File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 2168, in _agenerate_with_cache result = await self._agenerate( ^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_mistralai/chat_models.py", line 885, in _agenerate response = await acompletion_with_retry( ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_mistralai/chat_models.py", line 286, in acompletion_with_retry return await _completion_with_retry(**kwargs) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped return await copy(fn, *args, **kwargs) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__ do = await self.iter(retry_state=retry_state) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter result = await action(retry_state) ^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner return call(*args, **kwargs) ^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/__init__.py", line 393, in <lambda> self._add_action_func(lambda rs: rs.outcome.result()) ^^^^^^^^^^^^^^^^^^^ File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 449, in result return self.__get_result() ^^^^^^^^^^^^^^^^^^^ File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result raise self._exception File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__ result = await fn(*args, **kwargs) ^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_mistralai/chat_models.py", line 283, in _completion_with_retry await _araise_on_error(response) File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_mistralai/chat_models.py", line 245, in _araise_on_error raise httpx.HTTPStatusError( During task with name 'model' and id '8812d28b-45f2-cdbc-0d9a-21a29836d325' ", "user_id": "zeroniz", "Timestamp": "2026-09-04T09:34:59.641474", "source": "HttpServer", "message_type": "Error", "request_id": "request-4"}
+2026-09-04 09:34:59 IST | INFO     | NeuroSan:_log:823 - NeuroSan: time_taken_in_seconds includes overhead from Langchain and Neuro SAN
+2026-09-04 09:34:59 IST | INFO     | NeuroSan:_log:823 - NeuroSan: time_taken_in_seconds includes overhead from Langchain and Neuro SAN
+2026-09-04 09:34:59 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: {"token_accounting": {"total_tokens": 0, "prompt_tokens": 0, "completion_tokens": 0, "successful_requests": 0, "empty_responses": 0, "total_cost": 0.0, "time_taken_in_seconds": 0.4493129253387451, "caveats": ["Token usage from agents of the main agent network only. Usage from external agents is not included.", "Token counts are approximate and estimated using tiktoken."]}, "total_token_accounting": {"total_tokens": 0, "prompt_tokens": 0, "completion_tokens": 0, "successful_requests": 0, "empty_responses": 0, "total_cost": 0.0, "time_taken_in_seconds": 0.4493129253387451, "caveats": ["Request total: includes token usage from external agents invoked via direct sessions on this server. Usage from external agents reached over the network is not included.", "Token counts are approximate and estimated using tiktoken."], "models": {}}}
+2026-09-04 09:34:59 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Done with basic/opspilot.StreamingChat request for 'What all can you help us with?'
+2026-09-04 09:34:59 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 200 POST /api/v1/basic/opspilot/streaming_chat (::1) 873.45ms
+2026-09-04 09:34:59 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Finish basic/opspilot/streaming_chat
+2026-09-04 09:34:59 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Stats: {'NumProcessing': 0, 'Total': 4, '/api/v1/list': 1, 'basic/opspilot/connectivity': 2, 'basic/opspilot/streaming_chat': 1}
+2026-09-04 09:35:12 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Start basic/opspilot/streaming_chat
+2026-09-04 09:35:12 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Received a basic/opspilot.StreamingChat request for 'what is linux?'
+2026-09-04 09:35:12 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Agent network 'basic/opspilot' (ID: 4477694896) used for operation: streaming_chat
+2026-09-04 09:35:13 IST | ERROR    | NeuroSan:_log:819 - NeuroSan - {"message": "Got exception in  RunContextRunnable. Error: Error response 429 while fetching https://api.mistral.ai/v1/chat/completions: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}", "user_id": "zeroniz", "Timestamp": "2026-09-04T09:35:13.076093", "source": "HttpServer", "message_type": "Error", "request_id": "request-5"}
+2026-09-04 09:35:13 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:35:13 - basic/opspilot - INFO - {'otrace': ['IncidentCommander'], 'text': None}
+2026-09-04 09:35:13 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:35:13 - basic/opspilot - INFO - {'otrace': ['IncidentCommander'], 'text': ''}
+2026-09-04 09:35:13 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:35:13 - basic/opspilot - INFO - {'otrace': ['IncidentCommander'], 'text': ''}
+2026-09-04 09:35:13 IST | INFO     | nsflow:_log:823 - nsflow: {"type": "AI", "text": "Error from IncidentCommander: Agent stopped due to exception Error response 429 while fetching https://api.mistral.ai/v1/chat/completions: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}"}
+2026-09-04 09:35:13 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:35:13 - basic/opspilot - INFO - Streaming chat finished for client: session_1788494686696_c77a990d51dd4d
+2026-09-04 09:35:13 IST | INFO     | NeuroSan:_log:823 - NeuroSan: Rate limit exceeded
+2026-09-04 09:35:13 IST | ERROR    | NeuroSan:_log:819 - NeuroSan - {"message": "Traceback (most recent call last): File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/neuro_san/internals/run_context/langchain/core/run_context_runnable.py", line 223, in invoke_agent_chain chain_result: Dict[str, Any] = await self.agent_chain.ainvoke(input=inputs, config=runnable_config) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/pregel/main.py", line 4090, in ainvoke async for chunk in self.astream( File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/pregel/main.py", line 3440, in astream async for _ in runner.atick( File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/pregel/_runner.py", line 396, in atick await arun_with_retry( File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/pregel/_retry.py", line 744, in arun_with_retry return await task.proc.ainvoke(task.input, config) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 756, in ainvoke input = await asyncio.create_task( ^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 522, in ainvoke ret = await self.afunc(*args, **kwargs) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain/agents/factory.py", line 1534, in amodel_node model_response = await _execute_model_async(request) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain/agents/factory.py", line 1505, in _execute_model_async output = await model_.ainvoke(messages) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_core/runnables/base.py", line 6027, in ainvoke return await self.bound.ainvoke( ^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 500, in ainvoke llm_result = await self.agenerate_prompt( ^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 1877, in agenerate_prompt return await self.agenerate( ^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 1835, in agenerate raise exceptions[0] File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 2168, in _agenerate_with_cache result = await self._agenerate( ^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_mistralai/chat_models.py", line 885, in _agenerate response = await acompletion_with_retry( ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_mistralai/chat_models.py", line 286, in acompletion_with_retry return await _completion_with_retry(**kwargs) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped return await copy(fn, *args, **kwargs) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__ do = await self.iter(retry_state=retry_state) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter result = await action(retry_state) ^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner return call(*args, **kwargs) ^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/__init__.py", line 393, in <lambda> self._add_action_func(lambda rs: rs.outcome.result()) ^^^^^^^^^^^^^^^^^^^ File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 449, in result return self.__get_result() ^^^^^^^^^^^^^^^^^^^ File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result raise self._exception File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__ result = await fn(*args, **kwargs) ^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_mistralai/chat_models.py", line 283, in _completion_with_retry await _araise_on_error(response) File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_mistralai/chat_models.py", line 245, in _araise_on_error raise httpx.HTTPStatusError( During task with name 'model' and id '3fb27602-d385-fe1a-17f9-b881f7f55ef9' ", "user_id": "zeroniz", "Timestamp": "2026-09-04T09:35:13.078428", "source": "HttpServer", "message_type": "Error", "request_id": "request-5"}
+2026-09-04 09:35:13 IST | INFO     | NeuroSan:_log:823 - NeuroSan: time_taken_in_seconds includes overhead from Langchain and Neuro SAN
+2026-09-04 09:35:13 IST | INFO     | NeuroSan:_log:823 - NeuroSan: time_taken_in_seconds includes overhead from Langchain and Neuro SAN
+2026-09-04 09:35:13 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: {"token_accounting": {"total_tokens": 0, "prompt_tokens": 0, "completion_tokens": 0, "successful_requests": 0, "empty_responses": 0, "total_cost": 0.0, "time_taken_in_seconds": 0.3481738567352295, "caveats": ["Token usage from agents of the main agent network only. Usage from external agents is not included.", "Token counts are approximate and estimated using tiktoken."]}, "total_token_accounting": {"total_tokens": 0, "prompt_tokens": 0, "completion_tokens": 0, "successful_requests": 0, "empty_responses": 0, "total_cost": 0.0, "time_taken_in_seconds": 0.3481738567352295, "caveats": ["Request total: includes token usage from external agents invoked via direct sessions on this server. Usage from external agents reached over the network is not included.", "Token counts are approximate and estimated using tiktoken."], "models": {}}}
+2026-09-04 09:35:13 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Done with basic/opspilot.StreamingChat request for 'what is linux?'
+2026-09-04 09:35:13 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 200 POST /api/v1/basic/opspilot/streaming_chat (::1) 362.11ms
+2026-09-04 09:35:13 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Finish basic/opspilot/streaming_chat
+2026-09-04 09:35:13 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Stats: {'NumProcessing': 0, 'Total': 5, '/api/v1/list': 1, 'basic/opspilot/connectivity': 2, 'basic/opspilot/streaming_chat': 2}
+2026-09-04 09:37:52 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:37:52 - root - INFO - network_name: basic/opspilot, agent_name: log_search
+2026-09-04 09:37:52 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52374 - "GET /api/v1/networkconfig/basic/opspilot/agent/log_search HTTP/1.1" 200 OK
+2026-09-04 09:43:10 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Cleaning up plugin: ProcessLogBridgePlugin Plugin
+2026-09-04 09:43:10 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [ProcessLogBridgePlugin] Cleaning up
+2026-09-04 09:43:10 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [ProcessLogBridgePlugin] Cleanup complete
+2026-09-04 09:43:11 IST | INFO     | NeuroSanRunner:signal_handler:303 - Running cleanup for plugin: ProcessLogBridgePlugin Plugin
+2026-09-04 09:43:11 IST | INFO     | ProcessLogBridgePlugin:cleanup:87 - [ProcessLogBridgePlugin] Cleaning up
+2026-09-04 09:43:11 IST | INFO     | ProcessLogBridgePlugin:cleanup:89 - [ProcessLogBridgePlugin] Cleanup complete
+2026-09-04 09:46:40 IST | INFO     | ProcessLogBridge:_ensure_root_configured:229 - Runner logging initialized (rich console enabled)
+2026-09-04 09:46:41 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Will watch for changes in these directories: ['/Users/zeroniz/Github/neuro-san-studio']
+2026-09-04 09:46:41 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Uvicorn running on http://localhost:4173 (Press CTRL+C to quit)
+2026-09-04 09:46:41 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Started reloader process [9681] using StatReload
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Loading plugin: ProcessLogBridgePlugin from module: neuro_san_studio.plugins.log_bridge.process_log_bridge_plugin
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Loaded plugin: ProcessLogBridgePlugin Plugin
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Initializing plugin: ProcessLogBridgePlugin Plugin
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - [ProcessLogBridgePlugin] Initializing (PID=9682)
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - [ProcessLogBridgePlugin] Initialized (PID=9682)
+2026-09-04 09:46:44 IST | INFO     | nsflow:_log:823 - nsflow - /Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/jwt/api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 14 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+2026-09-04 09:46:44 IST | INFO     | nsflow:_log:823 - nsflow -   return self._jws.encode(
+2026-09-04 09:46:44 IST | INFO     | nsflow:_log:823 - nsflow - /Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/pydub/utils.py:170: RuntimeWarning: Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work
+2026-09-04 09:46:44 IST | INFO     | nsflow:_log:823 - nsflow -   warn("Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work", RuntimeWarning)
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for basic/advanced_calculator.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/a2a_research_report.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/agentic_rag.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/agentspace_adapter.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/arxiv_retriever.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/brave_search.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/confluence_rag.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/gemini_image_generation.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/gmail.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/google_search.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/google_maps.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/mcp_bmi_streamable_http.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/openai_video_generation.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/pdf_rag.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/persistent_memory_mem0.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/visual_question_answering.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/wikipedia_rag.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for industry/insurance_agents.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for industry/intranet_agents.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for industry/intranet_agents_with_memory_routing.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for industry/keybank.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for industry/news_sentiment_analysis.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for industry/real_estate.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for experimental/kwik_agents.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for experimental/cruse_agent.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for experimental/conscious_agent.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for experimental/log_analysis_agents.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:44 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for agent_network_architect.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 09:46:45 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:46:45 - root - INFO - frontend_dist_path: /Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/prebuilt_frontend/dist
+2026-09-04 09:46:45 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:46:45 - root - INFO - Serving frontend from: /Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/prebuilt_frontend/dist
+2026-09-04 09:46:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Started server process [9684]
+2026-09-04 09:46:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Waiting for application startup.
+2026-09-04 09:46:45 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:46:45 - root - INFO - FastAPI is starting up...
+2026-09-04 09:46:45 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:46:45 - root - INFO - Initializing NeuroSan config from environment variables...
+2026-09-04 09:46:45 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:46:45 - root - INFO - [Startup] Default NsConfig set to http://localhost:8080
+2026-09-04 09:46:45 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:46:45 - root - INFO - Initializing local database 'nss_local.db'...
+2026-09-04 09:46:45 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:46:45 - root - INFO - Local database 'nss_local.db' initialized
+2026-09-04 09:46:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Application startup complete.
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon restored in 12.13 seconds.
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Reading ./logging.hocon
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan - GIL state at server startup:  standard CPython build (GIL always enabled). CPython 3.12.0.  PYTHON_GIL=unset
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Using Authorizer: neuro_san.service.authorization.null.always_yes_authorizer.AlwaysYesAuthorizer
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan - >>>>>>>>>>>> Enabling MCP service...
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/LinkedInJobSeekerSupportNetwork to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/LinkedInJobSeekerSupportNetwork (50986 bytes): 4559163024
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent experimental/six_thinking_hats to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent experimental/six_thinking_hats (17216 bytes): 4559161776
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd_llm_fallbacks to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd_llm_fallbacks (5830 bytes): 4558859216
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd_pro_sly to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd_pro_sly (7112 bytes): 4559080288
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/banking_ops to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/banking_ops (69739 bytes): 4559159568
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/coffee_finder_advanced to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/coffee_finder_advanced (45616 bytes): 4559085328
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/persistent_memory_local to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/persistent_memory_local (8082 bytes): 4559159520
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/insurance_underwriting_agents to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/insurance_underwriting_agents (155094 bytes): 4556527552
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/smart_home to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/smart_home (47828 bytes): 4559083024
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/book_recommender_multiple_llm_configs to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/book_recommender_multiple_llm_configs (27311 bytes): 4559079616
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd_local to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd_local (4749 bytes): 4559078656
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd_pro_local to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd_pro_local (7155 bytes): 4559079712
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/wolfram_mcp to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/wolfram_mcp (5315 bytes): 4559171088
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/ddgs_search to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/ddgs_search (6174 bytes): 4559089360
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/telco_network_orchestration to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/telco_network_orchestration (103643 bytes): 4559561856
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/hello_world to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/hello_world (8148 bytes): 4559079184
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent experimental/copy_cat to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent experimental/copy_cat (11691 bytes): 4559161728
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/internal_communication_skill to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/internal_communication_skill (5484 bytes): 4559079808
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/google_workspace to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/google_workspace (14145 bytes): 4559087008
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/now_agents to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/now_agents (13119 bytes): 4559175264
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/you_search to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/you_search (7998 bytes): 4558862912
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/expedia to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/expedia (118946 bytes): 4559164752
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/openai_web_search to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/openai_web_search (7120 bytes): 4559092480
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/coffee_finder to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/coffee_finder (27475 bytes): 4559085040
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/wikimedia_search to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/wikimedia_search (14003 bytes): 4558863392
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/intranet_agents_with_tools to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/intranet_agents_with_tools (134262 bytes): 4559777632
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/agent_network_html_creator to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/agent_network_html_creator (6044 bytes): 4559087584
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/carmax to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/carmax (99846 bytes): 4559161872
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/opspilot to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/opspilot (14815 bytes): 4559171712
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/telco_network_support to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/telco_network_support (58862 bytes): 4559273568
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent agent_network_test_generator to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent agent_network_test_generator (49611 bytes): 4559166096
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/openai_image_generation to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/openai_image_generation (7350 bytes): 4559091904
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/coding_assistant to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/coding_assistant (13262 bytes): 4559081776
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/openai_code_interpreter to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/openai_code_interpreter (7130 bytes): 4559175312
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/anthropic_web_search to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/anthropic_web_search (7165 bytes): 4559088784
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/airline_policy to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/airline_policy (139039 bytes): 4559172912
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/consumer_decision_assistant to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/consumer_decision_assistant (198786 bytes): 4559163888
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/therapy_vignette_supervisors to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/therapy_vignette_supervisors (28413 bytes): 4559159808
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent experimental/mdap_decomposer to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent experimental/mdap_decomposer (23141 bytes): 4559161296
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd_pro_sly_local to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd_pro_sly_local (7990 bytes): 4555010944
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/you_search_free to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/you_search_free (5441 bytes): 4559089648
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/retail_ops_and_customer_service to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/retail_ops_and_customer_service (48384 bytes): 4559091088
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/airbnb to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/airbnb (81782 bytes): 4559093632
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd_pro to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd_pro (9779 bytes): 4559079568
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/macys to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/macys (200334 bytes): 4559165040
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/job_guessing_skill to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/job_guessing_skill (5437 bytes): 4559085568
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent agent_network_designer to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent agent_network_designer (28527 bytes): 4559166192
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd (6122 bytes): 4559080480
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/agentforce to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/agentforce (8826 bytes): 4559088160
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/pii_middleware to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/pii_middleware (4993 bytes): 4559082496
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/internet_info_gatherer to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/internet_info_gatherer (8444 bytes): 4559084464
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/airline_policy_web_search to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/airline_policy_web_search (192062 bytes): 4559269056
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/anthropic_code_execution to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/anthropic_code_execution (7204 bytes): 4559082976
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/cpg_agents to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/cpg_agents (72574 bytes): 4559269104
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/booking to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/booking (121292 bytes): 4559160960
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent experimental/cruse_theme_agent to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent experimental/cruse_theme_agent (27892 bytes): 4560025456
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent agent_network_editor to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent agent_network_editor (37133 bytes): 4559777584
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent agent_network_query_generator to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent agent_network_query_generator (10080 bytes): 4559777824
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent agent_network_instructions_editor to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent agent_network_instructions_editor (28239 bytes): 4560221824
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent experimental/cruse_widget_agent to allowed http service list
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent experimental/cruse_widget_agent (14997 bytes): 4559164464
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting 1 worker processes (worker_id=0, pid=9682)
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: HTTP server is running 1 instances on port 8080 with backlog 128
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: HTTP server idle connections timeout: 3600 seconds
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: HTTP server is shutting down after 1053981 requests
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: MCP server is running protocol 2025-06-18
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting StorageWatcher with 5 seconds period
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting RegistryStorageUpdater for ['/Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon'] with 5 seconds period
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Registry polling watchdog started on: /Users/zeroniz/Github/neuro-san-studio/registries for manifest ['/Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon'] with polling every 1 sec
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting TempNetworkStorageUpdater
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Waiting for new queues to be added for processing
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting EventWorkMonitor with 0.500000 seconds period
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting PeriodicEventInitiator with 1.000000 seconds period
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Found 0 periodic agent interactions
+2026-09-04 09:46:56 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: HealthProbeServer started on port 8081
+2026-09-04 09:47:04 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52528 - "GET /?network=basic%2Fopspilot HTTP/1.1" 200 OK
+2026-09-04 09:47:04 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52530 - "GET /apple-touch-icon-precomposed.png HTTP/1.1" 200 OK
+2026-09-04 09:47:05 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52528 - "GET /api/v1/vite_config.json HTTP/1.1" 200 OK
+2026-09-04 09:47:05 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52530 - "GET /apple-touch-icon.png HTTP/1.1" 200 OK
+2026-09-04 09:47:05 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52530 - "GET /vite.svg HTTP/1.1" 200 OK
+2026-09-04 09:47:05 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52528 - "GET /api/v1/version/nsflow HTTP/1.1" 200 OK
+2026-09-04 09:47:05 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52528 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 09:47:05 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52531 - "GET /api/v1/ping HTTP/1.1" 200 OK
+2026-09-04 09:47:05 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52533 - "GET /api/v1/ping HTTP/1.1" 200 OK
+2026-09-04 09:47:05 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52532 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 09:47:05 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52530 - "GET /favicon.ico HTTP/1.1" 200 OK
+2026-09-04 09:47:05 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:05 - root - INFO - Using thinking file: /tmp/agent_thinking.txt
+2026-09-04 09:47:05 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:05 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/logs/thinking_dir
+2026-09-04 09:47:05 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:05 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/basic/opspilot/http
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Start basic/opspilot/connectivity
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Received a basic/opspilot.Connectivity request for connectivity request
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Agent network 'basic/opspilot' (ID: 4559171712) used for operation: connectivity
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52528 - "GET /api/v1/connectivity/basic/opspilot HTTP/1.1" 200 OK
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Done with basic/opspilot.Connectivity request for connectivity request
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 200 GET /api/v1/basic/opspilot/connectivity (::1) 2555.41ms
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52531 - "GET /api/v1/networkconfig/basic/opspilot HTTP/1.1" 404 Not Found
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Finish basic/opspilot/connectivity
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52533 - "GET /api/v1/version/neuro-san HTTP/1.1" 200 OK
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52528 - "GET /api/v1/version/nsflow HTTP/1.1" 200 OK
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - root - INFO - Using thinking file: /tmp/agent_thinking.txt
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/logs/thinking_dir
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/basic/opspilot/http
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Start basic/opspilot/connectivity
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Received a basic/opspilot.Connectivity request for connectivity request
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Agent network 'basic/opspilot' (ID: 4559171712) used for operation: connectivity
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Done with basic/opspilot.Connectivity request for connectivity request
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 200 GET /api/v1/basic/opspilot/connectivity (::1) 7.31ms
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Finish basic/opspilot/connectivity
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52531 - "GET /api/v1/connectivity/basic/opspilot HTTP/1.1" 200 OK
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52534 - "WebSocket /api/v1/ws/logs/basic/opspilot/session_1788495425223_78b08244c51834" [accepted]
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - basic/opspilot - INFO - New logs client connected
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - root - INFO - Using thinking file: /tmp/agent_thinking.txt
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/logs/thinking_dir
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/basic/opspilot/http
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52535 - "WebSocket /api/v1/ws/chat/basic/opspilot/session_1788495425223_78b08244c51834" [accepted]
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - basic/opspilot - INFO - Chat client session_1788495425223_78b08244c51834 connected to agent: basic/opspilot
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52536 - "WebSocket /api/v1/ws/internalchat/basic/opspilot/session_1788495425223_78b08244c51834" [accepted]
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - basic/opspilot - INFO - Internal chat connected: basic/opspilot
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52537 - "WebSocket /api/v1/ws/slydata/basic/opspilot/session_1788495425223_78b08244c51834" [accepted]
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52538 - "WebSocket /api/v1/ws/progress/basic/opspilot/session_1788495425223_78b08244c51834" [accepted]
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - root - INFO - Using thinking file: /tmp/agent_thinking.txt
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/logs/thinking_dir
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/basic/opspilot/http
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Start basic/opspilot/connectivity
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52541 - "GET /api/v1/connectivity/basic/opspilot HTTP/1.1" 200 OK
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52542 - "WebSocket /api/v1/ws/logs/basic/opspilot/session_1788495425223_78b08244c51834" [accepted]
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Received a basic/opspilot.Connectivity request for connectivity request
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52533 - "GET /api/v1/mcp/oauth/connections HTTP/1.1" 200 OK
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Agent network 'basic/opspilot' (ID: 4559171712) used for operation: connectivity
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52528 - "GET /api/v1/mcp/oauth/redirect_uri HTTP/1.1" 200 OK
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - basic/opspilot - INFO - New logs client connected
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Done with basic/opspilot.Connectivity request for connectivity request
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52533 - "GET /api/v1/version/neuro-san HTTP/1.1" 200 OK
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - basic/opspilot - INFO - WebSocket chat client disconnected: session_1788495425223_78b08244c51834
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 200 GET /api/v1/basic/opspilot/connectivity (::1) 2.06ms
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52532 - "GET /api/v1/mcp/oauth/required/basic/opspilot HTTP/1.1" 200 OK
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52544 - "WebSocket /api/v1/ws/logs/basic/opspilot/session_1788495425223_78b08244c51834" [accepted]
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Finish basic/opspilot/connectivity
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52531 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Start /api/v1/list
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52541 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - basic/opspilot - INFO - New logs client connected
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 200 GET /api/v1/list (::1) 2.93ms
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52540 - "GET /api/v1/list?connection_type=http&host=localhost&port=8080 HTTP/1.1" 200 OK
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - root - INFO - Using thinking file: /tmp/agent_thinking.txt
+2026-09-04 09:47:08 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Finish /api/v1/list
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/logs/thinking_dir
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/basic/opspilot/http
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52545 - "WebSocket /api/v1/ws/chat/basic/opspilot/session_1788495425223_78b08244c51834" [accepted]
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - basic/opspilot - INFO - Chat client session_1788495425223_78b08244c51834 connected to agent: basic/opspilot
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52546 - "WebSocket /api/v1/ws/internalchat/basic/opspilot/session_1788495425223_78b08244c51834" [accepted]
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - basic/opspilot - INFO - Internal chat connected: basic/opspilot
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52547 - "WebSocket /api/v1/ws/slydata/basic/opspilot/session_1788495425223_78b08244c51834" [accepted]
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52549 - "WebSocket /api/v1/ws/progress/basic/opspilot/session_1788495425223_78b08244c51834" [accepted]
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52551 - "WebSocket /api/v1/ws/sustainability/basic/opspilot/session_1788495425223_78b08244c51834" [accepted]
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 09:47:08 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:08 - httpx - INFO - HTTP Request: GET http://localhost:8080/api/v1/list "HTTP/1.1 200 OK"
+2026-09-04 09:47:21 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Start basic/opspilot/streaming_chat
+2026-09-04 09:47:21 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Received a basic/opspilot.StreamingChat request for 'what is Linux?'
+2026-09-04 09:47:21 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Agent network 'basic/opspilot' (ID: 4559171712) used for operation: streaming_chat
+2026-09-04 09:47:22 IST | ERROR    | NeuroSan:_log:819 - NeuroSan - {"message": "Got exception in  RunContextRunnable. Error: Error response 429 while fetching https://api.mistral.ai/v1/chat/completions: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}", "user_id": "zeroniz", "Timestamp": "2026-09-04T09:47:22.671963", "source": "HttpServer", "message_type": "Error", "request_id": "request-5"}
+2026-09-04 09:47:22 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:22 - basic/opspilot - INFO - {'otrace': ['IncidentCommander'], 'text': None}
+2026-09-04 09:47:22 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:22 - basic/opspilot - INFO - {'otrace': ['IncidentCommander'], 'text': ''}
+2026-09-04 09:47:22 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:22 - basic/opspilot - INFO - {'otrace': ['IncidentCommander'], 'text': ''}
+2026-09-04 09:47:22 IST | INFO     | nsflow:_log:823 - nsflow: {"type": "AI", "text": "Error from IncidentCommander: Agent stopped due to exception Error response 429 while fetching https://api.mistral.ai/v1/chat/completions: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}"}
+2026-09-04 09:47:22 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 09:47:22 - basic/opspilot - INFO - Streaming chat finished for client: session_1788495425223_78b08244c51834
+2026-09-04 09:47:22 IST | INFO     | NeuroSan:_log:823 - NeuroSan: Rate limit exceeded
+2026-09-04 09:47:22 IST | ERROR    | NeuroSan:_log:819 - NeuroSan - {"message": "Traceback (most recent call last): File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/neuro_san/internals/run_context/langchain/core/run_context_runnable.py", line 223, in invoke_agent_chain chain_result: Dict[str, Any] = await self.agent_chain.ainvoke(input=inputs, config=runnable_config) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/pregel/main.py", line 4090, in ainvoke async for chunk in self.astream( File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/pregel/main.py", line 3440, in astream async for _ in runner.atick( File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/pregel/_runner.py", line 396, in atick await arun_with_retry( File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/pregel/_retry.py", line 744, in arun_with_retry return await task.proc.ainvoke(task.input, config) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 756, in ainvoke input = await asyncio.create_task( ^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 522, in ainvoke ret = await self.afunc(*args, **kwargs) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain/agents/factory.py", line 1534, in amodel_node model_response = await _execute_model_async(request) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain/agents/factory.py", line 1505, in _execute_model_async output = await model_.ainvoke(messages) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_core/runnables/base.py", line 6027, in ainvoke return await self.bound.ainvoke( ^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 500, in ainvoke llm_result = await self.agenerate_prompt( ^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 1877, in agenerate_prompt return await self.agenerate( ^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 1835, in agenerate raise exceptions[0] File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 2168, in _agenerate_with_cache result = await self._agenerate( ^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_mistralai/chat_models.py", line 885, in _agenerate response = await acompletion_with_retry( ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_mistralai/chat_models.py", line 286, in acompletion_with_retry return await _completion_with_retry(**kwargs) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped return await copy(fn, *args, **kwargs) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__ do = await self.iter(retry_state=retry_state) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter result = await action(retry_state) ^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner return call(*args, **kwargs) ^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/__init__.py", line 393, in <lambda> self._add_action_func(lambda rs: rs.outcome.result()) ^^^^^^^^^^^^^^^^^^^ File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 449, in result return self.__get_result() ^^^^^^^^^^^^^^^^^^^ File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result raise self._exception File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__ result = await fn(*args, **kwargs) ^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_mistralai/chat_models.py", line 283, in _completion_with_retry await _araise_on_error(response) File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_mistralai/chat_models.py", line 245, in _araise_on_error raise httpx.HTTPStatusError( During task with name 'model' and id 'eacede36-d9ee-214b-a64a-e78676e8bb6a' ", "user_id": "zeroniz", "Timestamp": "2026-09-04T09:47:22.701171", "source": "HttpServer", "message_type": "Error", "request_id": "request-5"}
+2026-09-04 09:47:22 IST | INFO     | NeuroSan:_log:823 - NeuroSan: time_taken_in_seconds includes overhead from Langchain and Neuro SAN
+2026-09-04 09:47:22 IST | INFO     | NeuroSan:_log:823 - NeuroSan: time_taken_in_seconds includes overhead from Langchain and Neuro SAN
+2026-09-04 09:47:22 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: {"token_accounting": {"total_tokens": 0, "prompt_tokens": 0, "completion_tokens": 0, "successful_requests": 0, "empty_responses": 0, "total_cost": 0.0, "time_taken_in_seconds": 0.3908271789550781, "caveats": ["Token usage from agents of the main agent network only. Usage from external agents is not included.", "Token counts are approximate and estimated using tiktoken."]}, "total_token_accounting": {"total_tokens": 0, "prompt_tokens": 0, "completion_tokens": 0, "successful_requests": 0, "empty_responses": 0, "total_cost": 0.0, "time_taken_in_seconds": 0.3908271789550781, "caveats": ["Request total: includes token usage from external agents invoked via direct sessions on this server. Usage from external agents reached over the network is not included.", "Token counts are approximate and estimated using tiktoken."], "models": {}}}
+2026-09-04 09:47:22 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Done with basic/opspilot.StreamingChat request for 'what is Linux?'
+2026-09-04 09:47:22 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 200 POST /api/v1/basic/opspilot/streaming_chat (::1) 963.19ms
+2026-09-04 09:47:22 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Finish basic/opspilot/streaming_chat
+2026-09-04 09:47:22 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Stats: {'NumProcessing': 0, 'Total': 5, 'basic/opspilot/connectivity': 3, '/api/v1/list': 1, 'basic/opspilot/streaming_chat': 1}
+2026-09-04 09:48:27 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Cleaning up plugin: ProcessLogBridgePlugin Plugin
+2026-09-04 09:48:27 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [ProcessLogBridgePlugin] Cleaning up
+2026-09-04 09:48:27 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [ProcessLogBridgePlugin] Cleanup complete
+2026-09-04 09:48:31 IST | INFO     | NeuroSanRunner:signal_handler:303 - Running cleanup for plugin: ProcessLogBridgePlugin Plugin
+2026-09-04 09:48:31 IST | INFO     | ProcessLogBridgePlugin:cleanup:87 - [ProcessLogBridgePlugin] Cleaning up
+2026-09-04 09:48:31 IST | INFO     | ProcessLogBridgePlugin:cleanup:89 - [ProcessLogBridgePlugin] Cleanup complete
+2026-09-04 10:16:42 IST | INFO     | ProcessLogBridge:_ensure_root_configured:229 - Runner logging initialized (rich console enabled)
+2026-09-04 10:16:42 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Will watch for changes in these directories: ['/Users/zeroniz/Github/neuro-san-studio']
+2026-09-04 10:16:42 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Uvicorn running on http://localhost:4173 (Press CTRL+C to quit)
+2026-09-04 10:16:42 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Started reloader process [15316] using StatReload
+2026-09-04 10:16:47 IST | INFO     | nsflow:_log:823 - nsflow - /Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/jwt/api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 14 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+2026-09-04 10:16:47 IST | INFO     | nsflow:_log:823 - nsflow -   return self._jws.encode(
+2026-09-04 10:16:47 IST | INFO     | nsflow:_log:823 - nsflow - /Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/pydub/utils.py:170: RuntimeWarning: Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work
+2026-09-04 10:16:47 IST | INFO     | nsflow:_log:823 - nsflow -   warn("Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work", RuntimeWarning)
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Loading plugin: ProcessLogBridgePlugin from module: neuro_san_studio.plugins.log_bridge.process_log_bridge_plugin
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Loaded plugin: ProcessLogBridgePlugin Plugin
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Initializing plugin: ProcessLogBridgePlugin Plugin
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - [ProcessLogBridgePlugin] Initializing (PID=15317)
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - [ProcessLogBridgePlugin] Initialized (PID=15317)
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for basic/advanced_calculator.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/a2a_research_report.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/agentic_rag.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/agentspace_adapter.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/arxiv_retriever.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/brave_search.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/confluence_rag.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/gemini_image_generation.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/gmail.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/google_search.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/google_maps.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/mcp_bmi_streamable_http.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/openai_video_generation.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/pdf_rag.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/persistent_memory_mem0.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/visual_question_answering.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for tools/wikipedia_rag.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for industry/insurance_agents.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for industry/intranet_agents.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for industry/intranet_agents_with_memory_routing.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for industry/keybank.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for industry/news_sentiment_analysis.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for industry/real_estate.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for experimental/kwik_agents.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for experimental/cruse_agent.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for experimental/conscious_agent.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for experimental/log_analysis_agents.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:47 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest entry for agent_network_architect.hocon in file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+2026-09-04 10:16:48 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:16:48 - root - INFO - frontend_dist_path: /Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/prebuilt_frontend/dist
+2026-09-04 10:16:48 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:16:48 - root - INFO - Serving frontend from: /Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/prebuilt_frontend/dist
+2026-09-04 10:16:48 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Started server process [15319]
+2026-09-04 10:16:48 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Waiting for application startup.
+2026-09-04 10:16:48 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:16:48 - root - INFO - FastAPI is starting up...
+2026-09-04 10:16:48 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:16:48 - root - INFO - Initializing NeuroSan config from environment variables...
+2026-09-04 10:16:48 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:16:48 - root - INFO - [Startup] Default NsConfig set to http://localhost:8080
+2026-09-04 10:16:48 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:16:48 - root - INFO - Initializing local database 'nss_local.db'...
+2026-09-04 10:16:48 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:16:48 - root - INFO - Local database 'nss_local.db' initialized
+2026-09-04 10:16:48 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Application startup complete.
+2026-09-04 10:16:49 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52971 - "GET / HTTP/1.1" 200 OK
+2026-09-04 10:16:49 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52973 - "GET /apple-touch-icon-precomposed.png HTTP/1.1" 200 OK
+2026-09-04 10:16:49 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52973 - "GET /apple-touch-icon.png HTTP/1.1" 200 OK
+2026-09-04 10:16:49 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52971 - "GET /api/v1/vite_config.json HTTP/1.1" 200 OK
+2026-09-04 10:16:50 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52973 - "GET /vite.svg HTTP/1.1" 200 OK
+2026-09-04 10:16:50 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52973 - "GET /favicon.ico HTTP/1.1" 200 OK
+2026-09-04 10:16:50 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52971 - "GET /api/v1/version/nsflow HTTP/1.1" 200 OK
+2026-09-04 10:16:50 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52971 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 10:16:50 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52974 - "GET /api/v1/ping HTTP/1.1" 200 OK
+2026-09-04 10:16:50 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52976 - "GET /api/v1/ping HTTP/1.1" 200 OK
+2026-09-04 10:16:50 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52975 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 10:16:50 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52971 - "GET /api/v1/version/neuro-san HTTP/1.1" 200 OK
+2026-09-04 10:16:51 IST | ERROR    | nsflow:_log:819 - nsflow - 2026-09-04 10:16:51 - root - ERROR - Failed to retrieve concierge list: 503: NeuroSan server at localhost:8080 is not reachable
+2026-09-04 10:16:51 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52974 - "GET /api/v1/list?connection_type=http&host=localhost&port=8080 HTTP/1.1" 500 Internal Server Error
+2026-09-04 10:16:51 IST | ERROR    | nsflow:_log:819 - nsflow - Traceback (most recent call last):
+2026-09-04 10:16:51 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52976 - "GET /api/v1/version/nsflow HTTP/1.1" 200 OK
+2026-09-04 10:16:51 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/backend/api/v1/fastapi_concierge_endpoints.py", line 45, in get_concierge_list
+2026-09-04 10:16:51 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52971 - "GET /api/v1/mcp/oauth/redirect_uri HTTP/1.1" 200 OK
+2026-09-04 10:16:51 IST | INFO     | nsflow:_log:823 - nsflow -     result = await ns_concierge_utils.list_concierge(metadata)
+2026-09-04 10:16:51 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52975 - "GET /api/v1/mcp/oauth/connections HTTP/1.1" 200 OK
+2026-09-04 10:16:51 IST | INFO     | nsflow:_log:823 - nsflow -              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-04 10:16:51 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52978 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 10:16:51 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/backend/utils/agentutils/ns_concierge_utils.py", line 82, in list_concierge
+2026-09-04 10:16:51 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52979 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 10:16:51 IST | INFO     | nsflow:_log:823 - nsflow -     raise HTTPException(
+2026-09-04 10:16:51 IST | INFO     | nsflow:_log:823 - nsflow - fastapi.exceptions.HTTPException: 503: NeuroSan server at localhost:8080 is not reachable
+2026-09-04 10:16:51 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52974 - "GET /api/v1/version/neuro-san HTTP/1.1" 200 OK
+2026-09-04 10:17:04 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest file /Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon restored in 17.72 seconds.
+2026-09-04 10:17:04 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Reading ./logging.hocon
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan - GIL state at server startup:  standard CPython build (GIL always enabled). CPython 3.12.0.  PYTHON_GIL=unset
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Using Authorizer: neuro_san.service.authorization.null.always_yes_authorizer.AlwaysYesAuthorizer
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan - >>>>>>>>>>>> Enabling MCP service...
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/openai_code_interpreter to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/openai_code_interpreter (7130 bytes): 4643022336
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/intranet_agents_with_tools to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/intranet_agents_with_tools (134262 bytes): 4643664960
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/ddgs_search to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/ddgs_search (6174 bytes): 4643025264
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/retail_ops_and_customer_service to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/retail_ops_and_customer_service (48384 bytes): 4643027520
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/airbnb to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/airbnb (81782 bytes): 4643652624
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent experimental/mdap_decomposer to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent experimental/mdap_decomposer (23141 bytes): 4643097200
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/agent_network_html_creator to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/agent_network_html_creator (6044 bytes): 4643024064
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/banking_ops to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/banking_ops (69739 bytes): 4643024880
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/persistent_memory_local to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/persistent_memory_local (8082 bytes): 4643026704
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent agent_network_test_generator to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent agent_network_test_generator (49611 bytes): 4643102384
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/expedia to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/expedia (118946 bytes): 4643097728
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd (6122 bytes): 4643017152
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/opspilot to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/opspilot (14815 bytes): 4643107424
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/anthropic_code_execution to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/anthropic_code_execution (7212 bytes): 4643019504
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/cpg_agents to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/cpg_agents (72574 bytes): 4522005984
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/smart_home to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/smart_home (47828 bytes): 4643022672
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/internet_info_gatherer to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/internet_info_gatherer (8444 bytes): 4643019792
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/now_agents to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/now_agents (13119 bytes): 4643106320
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/insurance_underwriting_agents to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/insurance_underwriting_agents (155094 bytes): 4643472160
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd_pro_local to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd_pro_local (7155 bytes): 4643014992
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd_pro_sly to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd_pro_sly (7112 bytes): 4643015472
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd_local to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd_local (4749 bytes): 4643016432
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/job_guessing_skill to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/job_guessing_skill (5437 bytes): 4643013888
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/pii_middleware to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/pii_middleware (4993 bytes): 4643018256
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd_llm_fallbacks to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd_llm_fallbacks (5830 bytes): 4642762592
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/coffee_finder_advanced to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/coffee_finder_advanced (45616 bytes): 4643022048
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd_pro to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd_pro (9779 bytes): 4643014608
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/agentforce to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/agentforce (8826 bytes): 4643024640
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/telco_network_support to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/telco_network_support (58862 bytes): 4643205536
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/consumer_decision_assistant to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/consumer_decision_assistant (198786 bytes): 4643100176
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/music_nerd_pro_sly_local to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/music_nerd_pro_sly_local (7990 bytes): 4643016768
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/book_recommender_multiple_llm_configs to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/book_recommender_multiple_llm_configs (27311 bytes): 4643016288
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/airline_policy_web_search to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/airline_policy_web_search (192062 bytes): 4643096384
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/anthropic_web_search to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/anthropic_web_search (7157 bytes): 4643020944
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/airline_policy to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/airline_policy (139047 bytes): 4643027808
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/coffee_finder to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/coffee_finder (27475 bytes): 4643021808
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/you_search to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/you_search (7998 bytes): 4643024928
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/booking to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/booking (121292 bytes): 4643098976
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/carmax to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/carmax (99854 bytes): 4643945360
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/therapy_vignette_supervisors to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/therapy_vignette_supervisors (28413 bytes): 4643482000
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/macys to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/macys (200334 bytes): 4643098736
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/openai_image_generation to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/openai_image_generation (7350 bytes): 4643028384
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/wikimedia_search to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/wikimedia_search (14003 bytes): 4643095808
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/you_search_free to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/you_search_free (5433 bytes): 4643026080
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/LinkedInJobSeekerSupportNetwork to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/LinkedInJobSeekerSupportNetwork (50994 bytes): 4643099312
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent agent_network_designer to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent agent_network_designer (28527 bytes): 4643101856
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/internal_communication_skill to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/internal_communication_skill (5484 bytes): 4643020080
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/openai_web_search to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/openai_web_search (7120 bytes): 4643108000
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/coding_assistant to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/coding_assistant (13262 bytes): 4643019216
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/hello_world to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/hello_world (8148 bytes): 4643016624
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent basic/wolfram_mcp to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent basic/wolfram_mcp (5315 bytes): 4643108048
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent tools/google_workspace to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent tools/google_workspace (14145 bytes): 4642766336
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent industry/telco_network_orchestration to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent industry/telco_network_orchestration (103635 bytes): 4643477056
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent experimental/six_thinking_hats to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent experimental/six_thinking_hats (17216 bytes): 4643098016
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent experimental/copy_cat to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent experimental/copy_cat (11683 bytes): 4643098064
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent agent_network_editor to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent agent_network_editor (37133 bytes): 4643028720
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent agent_network_query_generator to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent agent_network_query_generator (10080 bytes): 4643665008
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent agent_network_instructions_editor to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent agent_network_instructions_editor (28239 bytes): 4643101808
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent experimental/cruse_widget_agent to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent experimental/cruse_widget_agent (14989 bytes): 4643100752
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Added agent experimental/cruse_theme_agent to allowed http service list
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: ADDED network for agent experimental/cruse_theme_agent (27892 bytes): 4643099024
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting 1 worker processes (worker_id=0, pid=15317)
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: HTTP server is running 1 instances on port 8080 with backlog 128
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: HTTP server idle connections timeout: 3600 seconds
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: HTTP server is shutting down after 1074367 requests
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: MCP server is running protocol 2025-06-18
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting StorageWatcher with 5 seconds period
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting RegistryStorageUpdater for ['/Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon'] with 5 seconds period
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Registry polling watchdog started on: /Users/zeroniz/Github/neuro-san-studio/registries for manifest ['/Users/zeroniz/Github/neuro-san-studio/registries/manifest.hocon'] with polling every 1 sec
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting TempNetworkStorageUpdater
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Waiting for new queues to be added for processing
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting EventWorkMonitor with 0.500000 seconds period
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting PeriodicEventInitiator with 1.000000 seconds period
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Found 0 periodic agent interactions
+2026-09-04 10:17:05 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: HealthProbeServer started on port 8081
+2026-09-04 10:17:41 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52984 - "GET / HTTP/1.1" 200 OK
+2026-09-04 10:17:42 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52986 - "GET /apple-touch-icon-precomposed.png HTTP/1.1" 200 OK
+2026-09-04 10:17:43 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52984 - "GET /api/v1/vite_config.json HTTP/1.1" 200 OK
+2026-09-04 10:17:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52986 - "GET /apple-touch-icon.png HTTP/1.1" 200 OK
+2026-09-04 10:17:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52984 - "GET /api/v1/version/nsflow HTTP/1.1" 200 OK
+2026-09-04 10:17:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52984 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 10:17:47 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52988 - "GET /api/v1/ping HTTP/1.1" 200 OK
+2026-09-04 10:17:47 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52990 - "GET /api/v1/ping HTTP/1.1" 200 OK
+2026-09-04 10:17:47 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52989 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 10:17:48 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52986 - "GET /vite.svg HTTP/1.1" 200 OK
+2026-09-04 10:17:50 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52984 - "GET /api/v1/version/neuro-san HTTP/1.1" 200 OK
+2026-09-04 10:17:51 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52986 - "GET /favicon.ico HTTP/1.1" 200 OK
+2026-09-04 10:17:55 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52991 - "GET /api/v1/version/nsflow HTTP/1.1" 200 OK
+2026-09-04 10:17:55 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52994 - "GET /api/v1/mcp/oauth/redirect_uri HTTP/1.1" 200 OK
+2026-09-04 10:17:55 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52993 - "GET /api/v1/mcp/oauth/connections HTTP/1.1" 200 OK
+2026-09-04 10:17:55 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52991 - "GET /api/v1/version/neuro-san HTTP/1.1" 200 OK
+2026-09-04 10:17:55 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52995 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 10:17:55 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52996 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 10:17:55 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Start /api/v1/list
+2026-09-04 10:17:55 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 200 GET /api/v1/list (::1) 48.02ms
+2026-09-04 10:17:55 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:17:55 - httpx - INFO - HTTP Request: GET http://localhost:8080/api/v1/list "HTTP/1.1 200 OK"
+2026-09-04 10:17:55 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Finish /api/v1/list
+2026-09-04 10:17:55 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:52984 - "GET /api/v1/list?connection_type=http&host=localhost&port=8080 HTTP/1.1" 200 OK
+2026-09-04 10:18:10 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53001 - "WebSocket /api/v1/ws/logs/basic/opspilot/session_1788497263655_5fcdf94191a777" [accepted]
+2026-09-04 10:18:10 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 10:18:10 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:18:10 - basic/opspilot - INFO - New logs client connected
+2026-09-04 10:18:10 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:18:10 - root - INFO - Using thinking file: /tmp/agent_thinking.txt
+2026-09-04 10:18:10 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:18:10 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/logs/thinking_dir
+2026-09-04 10:18:10 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:18:10 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/basic/opspilot/http
+2026-09-04 10:18:58 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Start basic/opspilot/connectivity
+2026-09-04 10:18:58 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Received a basic/opspilot.Connectivity request for connectivity request
+2026-09-04 10:18:58 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53002 - "GET /api/v1/connectivity/basic/opspilot HTTP/1.1" 200 OK
+2026-09-04 10:18:58 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Agent network 'basic/opspilot' (ID: 4643107424) used for operation: connectivity
+2026-09-04 10:18:58 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:18:58 - root - INFO - Using thinking file: /tmp/agent_thinking.txt
+2026-09-04 10:18:58 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53003 - "GET /api/v1/networkconfig/basic/opspilot HTTP/1.1" 404 Not Found
+2026-09-04 10:18:58 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Done with basic/opspilot.Connectivity request for connectivity request
+2026-09-04 10:18:58 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:18:58 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/logs/thinking_dir
+2026-09-04 10:18:58 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53004 - "GET /api/v1/connectivity/basic/opspilot HTTP/1.1" 200 OK
+2026-09-04 10:18:58 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 200 GET /api/v1/basic/opspilot/connectivity (::1) 48139.67ms
+2026-09-04 10:18:58 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:18:58 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/basic/opspilot/http
+2026-09-04 10:18:58 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Finish basic/opspilot/connectivity
+2026-09-04 10:18:58 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53005 - "WebSocket /api/v1/ws/progress/basic/opspilot/session_1788497263655_5fcdf94191a777" [accepted]
+2026-09-04 10:18:58 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Start basic/opspilot/connectivity
+2026-09-04 10:18:58 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Received a basic/opspilot.Connectivity request for connectivity request
+2026-09-04 10:18:58 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 10:18:59 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53006 - "WebSocket /api/v1/ws/logs/basic/opspilot/session_1788497263655_5fcdf94191a777" [accepted]
+2026-09-04 10:18:59 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 10:18:59 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53000 - "GET /api/v1/mcp/oauth/required/basic/opspilot HTTP/1.1" 200 OK
+2026-09-04 10:18:59 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Agent network 'basic/opspilot' (ID: 4643107424) used for operation: connectivity
+2026-09-04 10:18:59 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:18:58 - root - INFO - Using thinking file: /tmp/agent_thinking.txt
+2026-09-04 10:18:59 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Done with basic/opspilot.Connectivity request for connectivity request
+2026-09-04 10:18:59 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:18:58 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/logs/thinking_dir
+2026-09-04 10:18:59 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 200 GET /api/v1/basic/opspilot/connectivity (::1) 48.94ms
+2026-09-04 10:18:59 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:18:58 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/basic/opspilot/http
+2026-09-04 10:18:59 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Finish basic/opspilot/connectivity
+2026-09-04 10:18:59 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53007 - "WebSocket /api/v1/ws/chat/basic/opspilot/session_1788497263655_5fcdf94191a777" [accepted]
+2026-09-04 10:18:59 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 10:18:59 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:18:58 - basic/opspilot - INFO - Chat client session_1788497263655_5fcdf94191a777 connected to agent: basic/opspilot
+2026-09-04 10:18:59 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53008 - "WebSocket /api/v1/ws/internalchat/basic/opspilot/session_1788497263655_5fcdf94191a777" [accepted]
+2026-09-04 10:18:59 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 10:18:59 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:18:58 - basic/opspilot - INFO - Internal chat connected: basic/opspilot
+2026-09-04 10:18:59 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53009 - "WebSocket /api/v1/ws/slydata/basic/opspilot/session_1788497263655_5fcdf94191a777" [accepted]
+2026-09-04 10:18:59 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 10:18:59 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53011 - "WebSocket /api/v1/ws/sustainability/basic/opspilot/session_1788497263655_5fcdf94191a777" [accepted]
+2026-09-04 10:18:59 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 10:19:23 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:19:23 - basic/opspilot - INFO - WebSocket chat client disconnected: session_1788497263655_5fcdf94191a777
+2026-09-04 10:20:50 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53067 - "GET / HTTP/1.1" 200 OK
+2026-09-04 10:20:53 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53069 - "GET /apple-touch-icon-precomposed.png HTTP/1.1" 200 OK
+2026-09-04 10:20:55 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53067 - "GET /api/v1/vite_config.json HTTP/1.1" 200 OK
+2026-09-04 10:20:58 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53071 - "GET /apple-touch-icon.png HTTP/1.1" 200 OK
+2026-09-04 10:21:06 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53071 - "GET /vite.svg HTTP/1.1" 200 OK
+2026-09-04 10:21:06 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53073 - "GET /api/v1/version/nsflow HTTP/1.1" 200 OK
+2026-09-04 10:21:06 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53073 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 10:21:06 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53073 - "GET /api/v1/ping HTTP/1.1" 200 OK
+2026-09-04 10:21:07 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53073 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 10:21:07 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53074 - "GET /api/v1/ping HTTP/1.1" 200 OK
+2026-09-04 10:21:07 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53071 - "GET /favicon.ico HTTP/1.1" 200 OK
+2026-09-04 10:21:07 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53073 - "GET /api/v1/version/neuro-san HTTP/1.1" 200 OK
+2026-09-04 10:21:09 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53078 - "GET /api/v1/version/nsflow HTTP/1.1" 200 OK
+2026-09-04 10:21:09 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53080 - "GET /api/v1/mcp/oauth/redirect_uri HTTP/1.1" 200 OK
+2026-09-04 10:21:09 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53079 - "GET /api/v1/mcp/oauth/connections HTTP/1.1" 200 OK
+2026-09-04 10:21:09 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53081 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 10:21:09 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Start /api/v1/list
+2026-09-04 10:21:09 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:21:09 - httpx - INFO - HTTP Request: GET http://localhost:8080/api/v1/list "HTTP/1.1 200 OK"
+2026-09-04 10:21:09 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53082 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 10:21:09 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 200 GET /api/v1/list (::1) 31.87ms
+2026-09-04 10:21:09 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53073 - "GET /api/v1/list?connection_type=http&host=localhost&port=8080 HTTP/1.1" 200 OK
+2026-09-04 10:21:09 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Finish /api/v1/list
+2026-09-04 10:21:10 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53078 - "GET /api/v1/version/neuro-san HTTP/1.1" 200 OK
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:25:27 - root - INFO - Using thinking file: /tmp/agent_thinking.txt
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:25:27 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/logs/thinking_dir
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:25:27 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/basic/opspilot/http
+2026-09-04 10:25:27 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Start basic/opspilot/connectivity
+2026-09-04 10:25:27 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Received a basic/opspilot.Connectivity request for connectivity request
+2026-09-04 10:25:27 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Agent network 'basic/opspilot' (ID: 4643107424) used for operation: connectivity
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53127 - "GET /api/v1/connectivity/basic/opspilot HTTP/1.1" 200 OK
+2026-09-04 10:25:27 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Done with basic/opspilot.Connectivity request for connectivity request
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53128 - "WebSocket /api/v1/ws/logs/basic/opspilot/session_1788497456126_3dd18d779c2060" [accepted]
+2026-09-04 10:25:27 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 200 GET /api/v1/basic/opspilot/connectivity (::1) 1.95ms
+2026-09-04 10:25:27 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Finish basic/opspilot/connectivity
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:25:27 - basic/opspilot - INFO - New logs client connected
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53129 - "WebSocket /api/v1/ws/logs/basic/opspilot/session_1788497456126_3dd18d779c2060" [accepted]
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:25:27 - root - INFO - Using thinking file: /tmp/agent_thinking.txt
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:25:27 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/logs/thinking_dir
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:25:27 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/basic/opspilot/http
+2026-09-04 10:25:27 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Start basic/opspilot/connectivity
+2026-09-04 10:25:27 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Received a basic/opspilot.Connectivity request for connectivity request
+2026-09-04 10:25:27 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Agent network 'basic/opspilot' (ID: 4643107424) used for operation: connectivity
+2026-09-04 10:25:27 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Done with basic/opspilot.Connectivity request for connectivity request
+2026-09-04 10:25:27 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 200 GET /api/v1/basic/opspilot/connectivity (::1) 1.83ms
+2026-09-04 10:25:27 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Finish basic/opspilot/connectivity
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53130 - "GET /api/v1/connectivity/basic/opspilot HTTP/1.1" 200 OK
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53131 - "GET /api/v1/networkconfig/basic/opspilot HTTP/1.1" 404 Not Found
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:25:27 - root - INFO - Using thinking file: /tmp/agent_thinking.txt
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:25:27 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/logs/thinking_dir
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:25:27 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/basic/opspilot/http
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53132 - "WebSocket /api/v1/ws/chat/basic/opspilot/session_1788497456126_3dd18d779c2060" [accepted]
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:25:27 - basic/opspilot - INFO - Chat client session_1788497456126_3dd18d779c2060 connected to agent: basic/opspilot
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53133 - "WebSocket /api/v1/ws/internalchat/basic/opspilot/session_1788497456126_3dd18d779c2060" [accepted]
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:25:27 - basic/opspilot - INFO - Internal chat connected: basic/opspilot
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53134 - "WebSocket /api/v1/ws/slydata/basic/opspilot/session_1788497456126_3dd18d779c2060" [accepted]
+2026-09-04 10:25:27 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 10:25:28 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53135 - "WebSocket /api/v1/ws/progress/basic/opspilot/session_1788497456126_3dd18d779c2060" [accepted]
+2026-09-04 10:25:28 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 10:25:28 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53126 - "GET /api/v1/mcp/oauth/required/basic/opspilot HTTP/1.1" 200 OK
+2026-09-04 10:25:28 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53138 - "WebSocket /api/v1/ws/sustainability/basic/opspilot/session_1788497456126_3dd18d779c2060" [accepted]
+2026-09-04 10:25:28 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 10:25:36 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Start basic/opspilot/streaming_chat
+2026-09-04 10:25:36 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Received a basic/opspilot.StreamingChat request for 'what is linux'
+2026-09-04 10:25:36 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Agent network 'basic/opspilot' (ID: 4643107424) used for operation: streaming_chat
+2026-09-04 10:25:36 IST | ERROR    | NeuroSan:_log:819 - NeuroSan - {"message": "Got exception in  RunContextRunnable. Error: Error response 429 while fetching https://api.mistral.ai/v1/chat/completions: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}", "user_id": "zeroniz", "Timestamp": "2026-09-04T10:25:36.858148", "source": "HttpServer", "message_type": "Error", "request_id": "request-7"}
+2026-09-04 10:25:36 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:25:36 - basic/opspilot - INFO - {'otrace': ['IncidentCommander'], 'text': None}
+2026-09-04 10:25:36 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:25:36 - basic/opspilot - INFO - {'otrace': ['IncidentCommander'], 'text': ''}
+2026-09-04 10:25:36 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:25:36 - basic/opspilot - INFO - {'otrace': ['IncidentCommander'], 'text': ''}
+2026-09-04 10:25:36 IST | INFO     | nsflow:_log:823 - nsflow: {"type": "AI", "text": "Error from IncidentCommander: Agent stopped due to exception Error response 429 while fetching https://api.mistral.ai/v1/chat/completions: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}"}
+2026-09-04 10:25:36 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:25:36 - basic/opspilot - INFO - Streaming chat finished for client: session_1788497456126_3dd18d779c2060
+2026-09-04 10:25:36 IST | INFO     | NeuroSan:_log:823 - NeuroSan: Rate limit exceeded
+2026-09-04 10:25:36 IST | ERROR    | NeuroSan:_log:819 - NeuroSan - {"message": "Traceback (most recent call last): File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/neuro_san/internals/run_context/langchain/core/run_context_runnable.py", line 223, in invoke_agent_chain chain_result: Dict[str, Any] = await self.agent_chain.ainvoke(input=inputs, config=runnable_config) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/pregel/main.py", line 4090, in ainvoke async for chunk in self.astream( File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/pregel/main.py", line 3440, in astream async for _ in runner.atick( File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/pregel/_runner.py", line 396, in atick await arun_with_retry( File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/pregel/_retry.py", line 744, in arun_with_retry return await task.proc.ainvoke(task.input, config) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 756, in ainvoke input = await asyncio.create_task( ^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 522, in ainvoke ret = await self.afunc(*args, **kwargs) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain/agents/factory.py", line 1534, in amodel_node model_response = await _execute_model_async(request) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain/agents/factory.py", line 1505, in _execute_model_async output = await model_.ainvoke(messages) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_core/runnables/base.py", line 6027, in ainvoke return await self.bound.ainvoke( ^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 500, in ainvoke llm_result = await self.agenerate_prompt( ^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 1877, in agenerate_prompt return await self.agenerate( ^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 1835, in agenerate raise exceptions[0] File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_core/language_models/chat_models.py", line 2168, in _agenerate_with_cache result = await self._agenerate( ^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_mistralai/chat_models.py", line 885, in _agenerate response = await acompletion_with_retry( ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_mistralai/chat_models.py", line 286, in acompletion_with_retry return await _completion_with_retry(**kwargs) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 193, in async_wrapped return await copy(fn, *args, **kwargs) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 112, in __call__ do = await self.iter(retry_state=retry_state) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 157, in iter result = await action(retry_state) ^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/_utils.py", line 111, in inner return call(*args, **kwargs) ^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/__init__.py", line 393, in <lambda> self._add_action_func(lambda rs: rs.outcome.result()) ^^^^^^^^^^^^^^^^^^^ File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 449, in result return self.__get_result() ^^^^^^^^^^^^^^^^^^^ File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result raise self._exception File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 116, in __call__ result = await fn(*args, **kwargs) ^^^^^^^^^^^^^^^^^^^^^^^^^ File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_mistralai/chat_models.py", line 283, in _completion_with_retry await _araise_on_error(response) File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/langchain_mistralai/chat_models.py", line 245, in _araise_on_error raise httpx.HTTPStatusError( During task with name 'model' and id '2a8990fd-614f-42f4-8d6f-ecb612e71019' ", "user_id": "zeroniz", "Timestamp": "2026-09-04T10:25:36.874952", "source": "HttpServer", "message_type": "Error", "request_id": "request-7"}
+2026-09-04 10:25:36 IST | INFO     | NeuroSan:_log:823 - NeuroSan: time_taken_in_seconds includes overhead from Langchain and Neuro SAN
+2026-09-04 10:25:36 IST | INFO     | NeuroSan:_log:823 - NeuroSan: time_taken_in_seconds includes overhead from Langchain and Neuro SAN
+2026-09-04 10:25:36 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: {"token_accounting": {"total_tokens": 0, "prompt_tokens": 0, "completion_tokens": 0, "successful_requests": 0, "empty_responses": 0, "total_cost": 0.0, "time_taken_in_seconds": 0.45482611656188965, "caveats": ["Token usage from agents of the main agent network only. Usage from external agents is not included.", "Token counts are approximate and estimated using tiktoken."]}, "total_token_accounting": {"total_tokens": 0, "prompt_tokens": 0, "completion_tokens": 0, "successful_requests": 0, "empty_responses": 0, "total_cost": 0.0, "time_taken_in_seconds": 0.45482611656188965, "caveats": ["Request total: includes token usage from external agents invoked via direct sessions on this server. Usage from external agents reached over the network is not included.", "Token counts are approximate and estimated using tiktoken."], "models": {}}}
+2026-09-04 10:25:36 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Done with basic/opspilot.StreamingChat request for 'what is linux'
+2026-09-04 10:25:36 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 200 POST /api/v1/basic/opspilot/streaming_chat (::1) 798.90ms
+2026-09-04 10:25:36 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Finish basic/opspilot/streaming_chat
+2026-09-04 10:25:36 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Stats: {'NumProcessing': 0, 'Total': 7, '/api/v1/list': 2, 'basic/opspilot/connectivity': 4, 'basic/opspilot/streaming_chat': 1}
+2026-09-04 10:25:37 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:25:37 - root - INFO - network_name: basic/opspilot, agent_name: IncidentCommander
+2026-09-04 10:25:37 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53141 - "GET /api/v1/networkconfig/basic/opspilot/agent/IncidentCommander HTTP/1.1" 200 OK
+2026-09-04 10:45:12 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53392 - "GET /?network=basic%2Fopspilot HTTP/1.1" 200 OK
+2026-09-04 10:45:12 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:45:12 - basic/opspilot - INFO - WebSocket chat client disconnected: session_1788497456126_3dd18d779c2060
+2026-09-04 10:45:12 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53394 - "GET /apple-touch-icon-precomposed.png HTTP/1.1" 200 OK
+2026-09-04 10:45:12 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53392 - "GET /api/v1/vite_config.json HTTP/1.1" 200 OK
+2026-09-04 10:45:13 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53394 - "GET /apple-touch-icon.png HTTP/1.1" 200 OK
+2026-09-04 10:45:13 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53392 - "GET /api/v1/version/nsflow HTTP/1.1" 200 OK
+2026-09-04 10:45:13 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53392 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 10:45:13 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53395 - "GET /api/v1/ping HTTP/1.1" 200 OK
+2026-09-04 10:45:13 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53397 - "GET /api/v1/ping HTTP/1.1" 200 OK
+2026-09-04 10:45:13 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53396 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-04 10:45:13 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53394 - "GET /vite.svg HTTP/1.1" 200 OK
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:45:14 - root - INFO - Using thinking file: /tmp/agent_thinking.txt
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:45:14 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/logs/thinking_dir
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:45:14 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/basic/opspilot/http
+2026-09-04 10:45:14 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Start basic/opspilot/connectivity
+2026-09-04 10:45:14 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Received a basic/opspilot.Connectivity request for connectivity request
+2026-09-04 10:45:14 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Agent network 'basic/opspilot' (ID: 4643107424) used for operation: connectivity
+2026-09-04 10:45:14 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Done with basic/opspilot.Connectivity request for connectivity request
+2026-09-04 10:45:14 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 200 GET /api/v1/basic/opspilot/connectivity (::1) 10.05ms
+2026-09-04 10:45:14 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Finish basic/opspilot/connectivity
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53392 - "GET /api/v1/connectivity/basic/opspilot HTTP/1.1" 200 OK
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53398 - "WebSocket /api/v1/ws/logs/basic/opspilot/session_1788498912591_6231aca8792755" [accepted]
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53395 - "GET /api/v1/networkconfig/basic/opspilot HTTP/1.1" 404 Not Found
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:45:14 - basic/opspilot - INFO - New logs client connected
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:45:14 - root - INFO - Using thinking file: /tmp/agent_thinking.txt
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:45:14 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/logs/thinking_dir
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:45:14 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/basic/opspilot/http
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53400 - "WebSocket /api/v1/ws/chat/basic/opspilot/session_1788498912591_6231aca8792755" [accepted]
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:45:14 - basic/opspilot - INFO - Chat client session_1788498912591_6231aca8792755 connected to agent: basic/opspilot
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53401 - "WebSocket /api/v1/ws/internalchat/basic/opspilot/session_1788498912591_6231aca8792755" [accepted]
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:45:14 - basic/opspilot - INFO - Internal chat connected: basic/opspilot
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53402 - "WebSocket /api/v1/ws/slydata/basic/opspilot/session_1788498912591_6231aca8792755" [accepted]
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53403 - "WebSocket /api/v1/ws/progress/basic/opspilot/session_1788498912591_6231aca8792755" [accepted]
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-04 10:45:14 - basic/opspilot - INFO - WebSocket chat client disconnected: session_1788498912591_6231aca8792755
+2026-09-04 10:45:14 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53394 - "GET /favicon.ico HTTP/1.1" 200 OK
+2026-09-04 10:45:18 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Cleaning up plugin: ProcessLogBridgePlugin Plugin
+2026-09-04 10:45:18 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [ProcessLogBridgePlugin] Cleaning up
+2026-09-04 10:45:18 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [ProcessLogBridgePlugin] Cleanup complete
+2026-09-04 10:45:19 IST | INFO     | NeuroSanRunner:signal_handler:303 - Running cleanup for plugin: ProcessLogBridgePlugin Plugin
+2026-09-04 10:45:19 IST | INFO     | ProcessLogBridgePlugin:cleanup:87 - [ProcessLogBridgePlugin] Cleaning up
+2026-09-04 10:45:19 IST | INFO     | ProcessLogBridgePlugin:cleanup:89 - [ProcessLogBridgePlugin] Cleanup complete

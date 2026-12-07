@@ -1,0 +1,80 @@
+2026-09-05 02:00:01 INFO [sas-scheduler-01] [scheduler] user=svc_sas batch=nightly_claims process=sasbatch.sh job_id=SB-20260905-0200 started
+2026-09-05 02:00:04 INFO [sas-batch-02] [sas] user=svc_sas batch=nightly_claims process=claims_load.sas initialization_complete
+2026-09-05 02:00:08 INFO [sas-batch-02] [fileio] user=svc_sas batch=nightly_claims path=/sasdata/in/claims_20260905.csv input_validation_started
+2026-09-05 02:00:13 WARN [sas-batch-02] [fileio] incident=INC008380944 user=svc_sas batch=nightly_claims path=/sasdata/in/claims_20260905.csv stat_latency_ms=1800
+2026-09-05 02:00:18 WARN [sas-scheduler-01] [dependency] incident=INC008380944 user=svc_sas batch=nightly_claims upstream=claims_etl status=UNKNOWN
+2026-09-05 02:00:24 WARN [sas-batch-02] [fileio] incident=INC008380944 user=svc_sas batch=nightly_claims expected_file_not_found retry=1
+2026-09-05 02:00:31 ERROR [sas-batch-02] [fileio] incident=INC008380944 user=svc_sas batch=nightly_claims missing_file=/sasdata/in/claims_20260905.csv
+2026-09-05 02:00:34 ERROR [sas-batch-02] [sas] incident=INC008380944 user=svc_sas batch=nightly_claims process=claims_load.sas file_path_missing rc=2
+2026-09-05 02:00:37 ERROR [sas-scheduler-01] [job] incident=INC008380944 user=svc_sas batch=nightly_claims job_id=SB-20260905-0200 aborted
+2026-09-05 02:00:43 WARN [sas-batch-02] [fileio] incident=INC008380944 user=svc_sas batch=nightly_claims output_not_written=true
+2026-09-05 02:00:51 INFO [ops-bastion-01] [incident] incident=INC008380944 user=oncall_jroberts detection=missing_input_file
+2026-09-05 02:01:02 INFO [ops-bastion-01] [operations] incident=INC008380944 user=oncall_jroberts batch=nightly_claims operations_contacted=true
+2026-09-05 02:01:13 INFO [ops-bastion-01] [investigation] incident=INC008380944 user=oncall_jroberts checking_upstream_etl
+2026-09-05 02:01:24 WARN [etl-01] [sftp] incident=INC008380944 user=svc_ingest source=claims_vendor delivery_status=late
+2026-09-05 02:01:35 WARN [etl-01] [sftp] incident=INC008380944 user=svc_ingest remote_file=claims_20260905.csv absent
+2026-09-05 02:01:46 INFO [ops-bastion-01] [investigation] incident=INC008380944 user=oncall_jroberts root_cause=upstream_etl_not_delivered
+2026-09-05 02:01:57 INFO [etl-01] [sftp] incident=INC008380944 user=svc_ingest connection=healthy
+2026-09-05 02:02:08 WARN [etl-01] [scheduler] incident=INC008380944 user=svc_ingest upstream_process=vendor_extract delayed_min=12
+2026-09-05 02:02:19 INFO [ops-bastion-01] [change] incident=INC008380944 user=oncall_jroberts rerun_hold=enabled
+2026-09-05 02:02:30 INFO [etl-01] [sftp] incident=INC008380944 user=svc_ingest transfer_started
+2026-09-05 02:02:41 INFO [etl-01] [sftp] incident=INC008380944 user=svc_ingest bytes_received=52428800
+2026-09-05 02:02:52 INFO [etl-01] [sftp] incident=INC008380944 user=svc_ingest bytes_received=104857600
+2026-09-05 02:03:03 INFO [etl-01] [sftp] incident=INC008380944 user=svc_ingest checksum=8b31d2 verified
+2026-09-05 02:03:14 INFO [etl-01] [fileio] incident=INC008380944 user=svc_ingest file_rename=claims_20260905.csv complete
+2026-09-05 02:03:25 INFO [sas-batch-02] [fileio] incident=INC008380944 user=svc_sas path=/sasdata/in/claims_20260905.csv visible=true
+2026-09-05 02:03:36 INFO [ops-bastion-01] [operations] incident=INC008380944 user=oncall_jroberts file_restored=true
+2026-09-05 02:03:47 INFO [sas-scheduler-01] [scheduler] incident=INC008380944 user=svc_sas batch=nightly_claims rerun_authorized
+2026-09-05 02:03:58 INFO [sas-batch-02] [sas] incident=INC008380944 user=svc_sas process=claims_load.sas rerun_started
+2026-09-05 02:04:09 INFO [sas-batch-02] [fileio] incident=INC008380944 user=svc_sas input_validation=passed
+2026-09-05 02:04:20 INFO [sas-batch-02] [sas] incident=INC008380944 user=svc_sas process=claims_load.sas rows_read=245981
+2026-09-05 02:04:31 INFO [sas-batch-02] [sas] incident=INC008380944 user=svc_sas process=claims_transform.sas validation_errors=0
+2026-09-05 02:04:42 INFO [sas-batch-02] [sas] incident=INC008380944 user=svc_sas batch=nightly_claims progress=25%
+2026-09-05 02:04:53 INFO [sas-batch-02] [sas] incident=INC008380944 user=svc_sas batch=nightly_claims progress=50%
+2026-09-05 02:05:04 INFO [sas-batch-02] [sas] incident=INC008380944 user=svc_sas batch=nightly_claims progress=75%
+2026-09-05 02:05:15 INFO [sas-batch-02] [sas] incident=INC008380944 user=svc_sas batch=nightly_claims progress=100%
+2026-09-05 02:05:26 INFO [sas-batch-02] [fileio] incident=INC008380944 user=svc_sas path=/sasdata/out/claims_summary.sas7bdat write_complete
+2026-09-05 02:05:37 INFO [sas-batch-02] [sas] incident=INC008380944 user=svc_sas process=claims_load.sas rows_written=245981
+2026-09-05 02:05:48 INFO [sas-scheduler-01] [job] incident=INC008380944 user=svc_sas batch=nightly_claims status=SUCCEEDED
+2026-09-05 02:05:59 INFO [sas-batch-02] [job] incident=INC008380944 user=svc_sas batch=nightly_claims execution_duration_sec=121
+2026-09-05 02:06:10 INFO [ops-bastion-01] [incident] incident=INC008380944 user=oncall_jroberts job_rerun=successful
+2026-09-05 02:06:21 WARN [etl-01] [sftp] incident=INC008380944 user=svc_ingest next_delivery_window=at_risk
+2026-09-05 02:06:32 INFO [etl-01] [sftp] incident=INC008380944 user=svc_ingest delivery_audit=written
+2026-09-05 02:06:43 INFO [sas-scheduler-01] [dependency] incident=INC008380944 user=svc_sas downstream_jobs=released
+2026-09-05 02:06:54 INFO [ops-bastion-01] [incident] incident=INC008380944 user=oncall_jroberts processing_completed=true
+2026-09-05 02:07:05 INFO [sas-batch-02] [fileio] incident=INC008380944 user=svc_monitor output_checksum=verified
+2026-09-05 02:07:16 INFO [sas-batch-02] [sas] incident=INC008380944 user=svc_monitor process=claims_load.sas log_closed=true
+2026-09-05 02:07:27 INFO [ops-bastion-01] [incident] incident=INC008380944 user=oncall_jroberts status=Monitoring
+2026-09-05 02:07:38 INFO [sas-scheduler-01] [scheduler] incident=INC008380944 user=svc_monitor queue_depth=0
+2026-09-05 02:07:49 INFO [etl-01] [sftp] incident=INC008380944 user=svc_monitor source_available=true
+2026-09-05 02:08:00 INFO [ops-bastion-01] [incident] incident=INC008380944 user=oncall_jroberts resolution_recommendation=upstream_delivery_alert
+2026-09-05 02:08:11 INFO [sas-batch-02] [job] incident=INC008380944 user=svc_monitor failed_runs=0
+2026-09-05 02:08:22 INFO [ops-bastion-01] [incident] incident=INC008380944 user=oncall_jroberts incident_resolved=true
+2026-09-05 02:08:33 INFO [sas-batch-02] [fileio] incident=INC008380944 user=svc_monitor input_retention=passed
+2026-09-05 02:08:44 INFO [sas-scheduler-01] [dependency] incident=INC008380944 user=svc_monitor next_run=scheduled
+2026-09-05 02:08:55 INFO [ops-bastion-01] [incident] incident=INC008380944 user=oncall_jroberts recovery_verification=complete
+2026-09-05 02:09:06 INFO [sas-batch-02] [sas] incident=INC008380944 user=svc_monitor process=claims_transform.sas health=passed
+2026-09-05 02:09:17 INFO [ops-bastion-01] [incident] incident=INC008380944 user=oncall_jroberts evidence_archived=true
+2026-09-05 02:09:28 INFO [sas-scheduler-01] [scheduler] incident=INC008380944 user=svc_monitor alert_state=clear
+2026-09-05 02:09:39 INFO [sas-batch-02] [job] incident=INC008380944 user=svc_monitor batch=nightly_claims final_status=SUCCEEDED
+2026-09-05 02:09:50 INFO [ops-bastion-01] [incident] incident=INC008380944 user=oncall_jroberts monitoring_handoff=complete
+2026-09-05 02:10:01 INFO [etl-01] [sftp] incident=INC008380944 user=svc_monitor checksum_probe=passed
+2026-09-05 02:10:12 INFO [ops-bastion-01] [incident] incident=INC008380944 user=oncall_jroberts no_regression_detected
+2026-09-05 02:10:23 INFO [sas-scheduler-01] [scheduler] incident=INC008380944 user=svc_monitor service_available=true
+2026-09-05 02:10:34 INFO [sas-batch-02] [fileio] incident=INC008380944 user=svc_monitor file_path_validation=passed
+2026-09-05 02:10:45 INFO [ops-bastion-01] [incident] incident=INC008380944 user=oncall_jroberts closure_criteria_met=true
+2026-09-05 02:10:56 INFO [sas-batch-02] [sas] incident=INC008380944 user=svc_monitor process=claims_load.sas final_probe=passed
+2026-09-05 02:11:07 INFO [ops-bastion-01] [incident] incident=INC008380944 user=oncall_jroberts final_status=Resolved
+2026-09-05 02:11:18 INFO [sas-scheduler-01] [scheduler] incident=INC008380944 user=svc_monitor batch_schedule=healthy
+2026-09-05 02:11:29 INFO [ops-bastion-01] [incident] incident=INC008380944 user=oncall_jroberts timeline_archived=true
+2026-09-05 02:11:40 INFO [sas-batch-02] [job] incident=INC008380944 user=svc_monitor audit_record=written
+2026-09-05 02:11:51 INFO [ops-bastion-01] [incident] incident=INC008380944 user=oncall_jroberts support_handoff=complete
+2026-09-05 02:12:02 INFO [etl-01] [sftp] incident=INC008380944 user=svc_monitor upstream_monitoring=enabled
+2026-09-05 02:12:13 INFO [sas-batch-02] [sas] incident=INC008380944 user=svc_monitor process=claims_load.sas completion_code=0
+2026-09-05 02:12:24 INFO [ops-bastion-01] [incident] incident=INC008380944 user=oncall_jroberts user_impact=cleared
+2026-09-05 02:12:35 INFO [sas-scheduler-01] [scheduler] incident=INC008380944 user=svc_monitor next_batch=accepted
+2026-09-05 02:12:46 INFO [sas-batch-02] [sas] incident=INC008380944 user=svc_monitor process=claims_load.sas return_code=0
+2026-09-05 02:12:57 INFO [etl-01] [sftp] incident=INC008380944 user=svc_monitor next_delivery=confirmed
+2026-09-05 02:13:08 INFO [ops-bastion-01] [incident] incident=INC008380944 user=oncall_jroberts postmortem_ticket=PM005104
+2026-09-05 02:13:19 INFO [sas-scheduler-01] [dependency] incident=INC008380944 user=svc_monitor source_file_watch=enabled
+2026-09-05 02:13:30 INFO [ops-bastion-01] [incident] incident=INC008380944 user=oncall_jroberts final_health_check=passed

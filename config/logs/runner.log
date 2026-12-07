@@ -1,0 +1,356 @@
+2026-09-01 13:13:34 IST | INFO     | ProcessLogBridge:_ensure_root_configured:229 - Runner logging initialized (rich console enabled)
+2026-09-01 13:13:34 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Will watch for changes in these directories: ['/Users/zeroniz/Github/neuro-san-studio/config']
+2026-09-01 13:13:34 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Uvicorn running on http://localhost:4173 (Press CTRL+C to quit)
+2026-09-01 13:13:34 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Started reloader process [8709] using StatReload
+2026-09-01 13:13:38 IST | INFO     | nsflow:_log:823 - nsflow - /Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/jwt/api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 14 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+2026-09-01 13:13:38 IST | INFO     | nsflow:_log:823 - nsflow -   return self._jws.encode(
+2026-09-01 13:13:38 IST | INFO     | nsflow:_log:823 - nsflow - /Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/pydub/utils.py:170: RuntimeWarning: Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work
+2026-09-01 13:13:38 IST | INFO     | nsflow:_log:823 - nsflow -   warn("Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work", RuntimeWarning)
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Loading plugin: ProcessLogBridgePlugin from module: neuro_san_studio.plugins.log_bridge.process_log_bridge_plugin
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Loaded plugin: ProcessLogBridgePlugin Plugin
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Initializing plugin: ProcessLogBridgePlugin Plugin
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan - [ProcessLogBridgePlugin] Initializing (PID=8710)
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan - [ProcessLogBridgePlugin] Initialized (PID=8710)
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Manifest file /Users/zeroniz/Github/neuro-san-studio/config/registries/manifest.hocon did not exist or was essentially empty.
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan - Reading /Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/neuro_san/deploy/logging.hocon
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan - GIL state at server startup:  standard CPython build (GIL always enabled). CPython 3.12.0.  PYTHON_GIL=unset
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Using Authorizer: neuro_san.service.authorization.null.always_yes_authorizer.AlwaysYesAuthorizer
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan - >>>>>>>>>>>> Enabling MCP service...
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting 1 worker processes (worker_id=0, pid=8710)
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: HTTP server is running 1 instances on port 8080 with backlog 128
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: HTTP server idle connections timeout: 3600 seconds
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: HTTP server is shutting down after 1070683 requests
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: MCP server is running protocol 2025-06-18
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting StorageWatcher with 5 seconds period
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting RegistryStorageUpdater for ['/Users/zeroniz/Github/neuro-san-studio/config/registries/manifest.hocon'] with 5 seconds period
+2026-09-01 13:13:38 IST | ERROR    | NeuroSan:_log:819 - NeuroSan:HttpServer: Failed to start StorageWatcher: [Errno 2] No such file or directory: '/Users/zeroniz/Github/neuro-san-studio/config/registries'
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting TempNetworkStorageUpdater
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Waiting for new queues to be added for processing
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting EventWorkMonitor with 0.500000 seconds period
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Starting PeriodicEventInitiator with 1.000000 seconds period
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Found 0 periodic agent interactions
+2026-09-01 13:13:38 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: HealthProbeServer started on port 8081
+2026-09-01 13:13:39 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:39 - root - INFO - frontend_dist_path: /Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/prebuilt_frontend/dist
+2026-09-01 13:13:39 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:39 - root - INFO - Serving frontend from: /Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/prebuilt_frontend/dist
+2026-09-01 13:13:39 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Started server process [8712]
+2026-09-01 13:13:39 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Waiting for application startup.
+2026-09-01 13:13:39 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:39 - root - INFO - FastAPI is starting up...
+2026-09-01 13:13:39 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:39 - root - INFO - Initializing NeuroSan config from environment variables...
+2026-09-01 13:13:39 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:39 - root - INFO - [Startup] Default NsConfig set to http://localhost:8080
+2026-09-01 13:13:39 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:39 - root - INFO - Initializing local database 'nss_local.db'...
+2026-09-01 13:13:39 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:39 - root - INFO - Local database 'nss_local.db' initialized
+2026-09-01 13:13:39 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Application startup complete.
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53411 - "GET /?network=experimental%2Fsix_thinking_hats HTTP/1.1" 200 OK
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53411 - "GET /api/v1/vite_config.json HTTP/1.1" 200 OK
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53411 - "GET /api/v1/version/nsflow HTTP/1.1" 200 OK
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53411 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53412 - "GET /api/v1/ping HTTP/1.1" 200 OK
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53413 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53414 - "GET /api/v1/ping HTTP/1.1" 200 OK
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:45 - root - INFO - Using thinking file: /Users/zeroniz/Github/neuro-san-studio/config/logs/agent_thinking.txt
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:45 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/config/logs/thinking_dir
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:45 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/experimental/six_thinking_hats/http
+2026-09-01 13:13:45 IST | ERROR    | NeuroSan:_log:819 - NeuroSan:HttpServer: error: Invalid request path /api/v1/experimental/six_thinking_hats/connectivity
+2026-09-01 13:13:45 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 404 GET /api/v1/experimental/six_thinking_hats/connectivity (::1) 1.71ms
+2026-09-01 13:13:45 IST | ERROR    | nsflow:_log:819 - nsflow - 2026-09-01 13:13:45 - root - ERROR - Failed to retrieve connectivity info: 
+2026-09-01 13:13:45 IST | DEBUG    | nsflow:_log:825 - nsflow -         Some basic suggestions to help debug connectivity issues:
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53411 - "GET /api/v1/connectivity/experimental/six_thinking_hats HTTP/1.1" 500 Internal Server Error
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -         1. Ensure the server is running and reachable:
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53412 - "GET /api/v1/networkconfig/experimental/six_thinking_hats HTTP/1.1" 404 Not Found
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            ping <server_address>
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            curl -v <server_url>
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -         2. Check network issues:
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            traceroute <server_address>  # Linux/macOS
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            tracert <server_address>  # Windows
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -         3. Ensure you are using correct protocol (http/https) and port number;
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -         4. Run service health check:
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            curl <server_url:server_port>
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -         5. Try testing with increased timeout;
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -         6. Did you misspell the agent and/or method name in your http://localhost:8080/api/v1/experimental/six_thinking_hats/connectivity request path?
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -         7. If working with a local docker container:
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            7.1 Does your http port EXPOSEd in the Dockerfile match your value for AGENT_HTTP_PORT?
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            7.2 Did you add a -p <server_port>:<server_port> to your docker run command line to map container port(s)
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -                to your local ones?
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -         8. Is the agent turned on in your manifest.hocon?
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -         9. If you are attempting to use https, know that the default server configurations do not
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            provide any of the necessary certificates for this to work and any certs used will
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            need to be well known.  If you're unfamiliar with this process, it's a big deal.
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            Try regular http instead.
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -         10. Is the server your are attempting to reach running with an AGENT_AUTHORIZER?
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -             If so, have the administrator for the server check its authorization
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -             policy/database to be sure the your user has the correct permissions for the network.
+2026-09-01 13:13:45 IST | ERROR    | nsflow:_log:819 - nsflow - Traceback (most recent call last):
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/neuro_san/session/http_service_agent_session.py", line 68, in connectivity
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -     result_dict = json.loads(response.text)
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/__init__.py", line 346, in loads
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -     return _default_decoder.decode(s)
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/decoder.py", line 337, in decode
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -     obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/decoder.py", line 355, in raw_decode
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -     raise JSONDecodeError("Expecting value", s, err.value) from None
+2026-09-01 13:13:45 IST | ERROR    | nsflow:_log:819 - nsflow - json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - The above exception was the direct cause of the following exception:
+2026-09-01 13:13:45 IST | ERROR    | nsflow:_log:819 - nsflow - Traceback (most recent call last):
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/backend/api/v1/agent_flows.py", line 49, in get_agent_network
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -     result = ns_utils.get_connectivity()
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/backend/utils/agentutils/ns_websocket_utils.py", line 249, in get_connectivity
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -     return self.session.connectivity(data)
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/neuro_san/session/http_service_agent_session.py", line 71, in connectivity
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -     raise ValueError(self.help_message(path)) from exc
+2026-09-01 13:13:45 IST | ERROR    | nsflow:_log:819 - nsflow - ValueError: 
+2026-09-01 13:13:45 IST | DEBUG    | nsflow:_log:825 - nsflow -         Some basic suggestions to help debug connectivity issues:
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -         1. Ensure the server is running and reachable:
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            ping <server_address>
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            curl -v <server_url>
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -         2. Check network issues:
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            traceroute <server_address>  # Linux/macOS
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            tracert <server_address>  # Windows
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -         3. Ensure you are using correct protocol (http/https) and port number;
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -         4. Run service health check:
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            curl <server_url:server_port>
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -         5. Try testing with increased timeout;
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -         6. Did you misspell the agent and/or method name in your http://localhost:8080/api/v1/experimental/six_thinking_hats/connectivity request path?
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -         7. If working with a local docker container:
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            7.1 Does your http port EXPOSEd in the Dockerfile match your value for AGENT_HTTP_PORT?
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            7.2 Did you add a -p <server_port>:<server_port> to your docker run command line to map container port(s)
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -                to your local ones?
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -         8. Is the agent turned on in your manifest.hocon?
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -         9. If you are attempting to use https, know that the default server configurations do not
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            provide any of the necessary certificates for this to work and any certs used will
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            need to be well known.  If you're unfamiliar with this process, it's a big deal.
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -            Try regular http instead.
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -         10. Is the server your are attempting to reach running with an AGENT_AUTHORIZER?
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -             If so, have the administrator for the server check its authorization
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow -             policy/database to be sure the your user has the correct permissions for the network.
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53415 - "WebSocket /api/v1/ws/logs/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:45 - experimental/six_thinking_hats - INFO - New logs client connected
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:45 - root - INFO - Using thinking file: /Users/zeroniz/Github/neuro-san-studio/config/logs/agent_thinking.txt
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:45 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/config/logs/thinking_dir
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:45 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/experimental/six_thinking_hats/http
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53416 - "WebSocket /api/v1/ws/chat/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:45 - experimental/six_thinking_hats - INFO - Chat client session_1788248625489_0da1250f0f80eb connected to agent: experimental/six_thinking_hats
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53417 - "WebSocket /api/v1/ws/internalchat/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:45 - experimental/six_thinking_hats - INFO - Internal chat connected: experimental/six_thinking_hats
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53418 - "WebSocket /api/v1/ws/slydata/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53419 - "WebSocket /api/v1/ws/progress/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+2026-09-01 13:13:45 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53413 - "GET /api/v1/version/neuro-san HTTP/1.1" 200 OK
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:46 - root - INFO - MCP auth: network 'experimental/six_thinking_hats' not readable locally: 
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53414 - "GET /api/v1/mcp/oauth/required/experimental/six_thinking_hats HTTP/1.1" 200 OK
+2026-09-01 13:13:46 IST | ERROR    | nsflow:_log:819 - nsflow - Agent named "experimental/six_thinking_hats.hocon" not found in manifest file: /Users/zeroniz/Github/neuro-san-studio/config/registries/manifest.hocon.
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - Some things to check:
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - 1. If the manifest file named above is None, know that the default points
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -    to the one provided with the neuro-san library for a smoother out-of-box
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -    experience.  If the agent you wanted is not part of that standard distribution,
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -    you need to set the AGENT_MANIFEST_FILE environment variable to point to a
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -    manifest.hocon file associated with your own project(s).
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - 2. Check that the environment variable AGENT_MANIFEST_FILE is pointing to
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -    the manifest.hocon file that you expect and has no typos.
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - 3. Does your manifest.hocon file contain a key for the agent specified?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - 4. Does the value for the key in the manifest file have a value of 'true'?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - 5. Does your agent name have a typo either in the hocon file or on the command line?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:46 - root - INFO - Using thinking file: /Users/zeroniz/Github/neuro-san-studio/config/logs/agent_thinking.txt
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:46 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/config/logs/thinking_dir
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:46 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/experimental/six_thinking_hats/http
+2026-09-01 13:13:46 IST | ERROR    | NeuroSan:_log:819 - NeuroSan:HttpServer: error: Invalid request path /api/v1/experimental/six_thinking_hats/connectivity
+2026-09-01 13:13:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 404 GET /api/v1/experimental/six_thinking_hats/connectivity (::1) 1.49ms
+2026-09-01 13:13:46 IST | ERROR    | nsflow:_log:819 - nsflow - 2026-09-01 13:13:46 - root - ERROR - Failed to retrieve connectivity info: 
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53412 - "GET /api/v1/connectivity/experimental/six_thinking_hats HTTP/1.1" 500 Internal Server Error
+2026-09-01 13:13:46 IST | DEBUG    | nsflow:_log:825 - nsflow -         Some basic suggestions to help debug connectivity issues:
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53413 - "GET /api/v1/version/nsflow HTTP/1.1" 200 OK
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         1. Ensure the server is running and reachable:
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            ping <server_address>
+2026-09-01 13:13:46 IST | ERROR    | NeuroSan:_log:819 - NeuroSan:HttpServer: error: Invalid request path /api/v1/experimental/six_thinking_hats/connectivity
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53414 - "GET /api/v1/connectivity/experimental/six_thinking_hats HTTP/1.1" 500 Internal Server Error
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            curl -v <server_url>
+2026-09-01 13:13:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 404 GET /api/v1/experimental/six_thinking_hats/connectivity (::1) 1.09ms
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         2. Check network issues:
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            traceroute <server_address>  # Linux/macOS
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            tracert <server_address>  # Windows
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         3. Ensure you are using correct protocol (http/https) and port number;
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         4. Run service health check:
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53425 - "GET /api/v1/mcp/oauth/redirect_uri HTTP/1.1" 200 OK
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            curl <server_url:server_port>
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53412 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         5. Try testing with increased timeout;
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53424 - "GET /api/v1/mcp/oauth/connections HTTP/1.1" 200 OK
+2026-09-01 13:13:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Start /api/v1/list
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         6. Did you misspell the agent and/or method name in your http://localhost:8080/api/v1/experimental/six_thinking_hats/connectivity request path?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53413 - "GET /api/v1/get_ns_config HTTP/1.1" 200 OK
+2026-09-01 13:13:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] 200 GET /api/v1/list (::1) 1.27ms
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         7. If working with a local docker container:
+2026-09-01 13:13:46 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [0] Finish /api/v1/list
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53411 - "GET /api/v1/list?connection_type=http&host=localhost&port=8080 HTTP/1.1" 200 OK
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            7.1 Does your http port EXPOSEd in the Dockerfile match your value for AGENT_HTTP_PORT?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            7.2 Did you add a -p <server_port>:<server_port> to your docker run command line to map container port(s)
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -                to your local ones?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         8. Is the agent turned on in your manifest.hocon?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         9. If you are attempting to use https, know that the default server configurations do not
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            provide any of the necessary certificates for this to work and any certs used will
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            need to be well known.  If you're unfamiliar with this process, it's a big deal.
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            Try regular http instead.
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         10. Is the server your are attempting to reach running with an AGENT_AUTHORIZER?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -             If so, have the administrator for the server check its authorization
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -             policy/database to be sure the your user has the correct permissions for the network.
+2026-09-01 13:13:46 IST | ERROR    | nsflow:_log:819 - nsflow - Traceback (most recent call last):
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/neuro_san/session/http_service_agent_session.py", line 68, in connectivity
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53414 - "GET /api/v1/version/neuro-san HTTP/1.1" 200 OK
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -     result_dict = json.loads(response.text)
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/__init__.py", line 346, in loads
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -     return _default_decoder.decode(s)
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/decoder.py", line 337, in decode
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -     obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/decoder.py", line 355, in raw_decode
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -     raise JSONDecodeError("Expecting value", s, err.value) from None
+2026-09-01 13:13:46 IST | ERROR    | nsflow:_log:819 - nsflow - json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - The above exception was the direct cause of the following exception:
+2026-09-01 13:13:46 IST | ERROR    | nsflow:_log:819 - nsflow - Traceback (most recent call last):
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/backend/api/v1/agent_flows.py", line 49, in get_agent_network
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -     result = ns_utils.get_connectivity()
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/backend/utils/agentutils/ns_websocket_utils.py", line 249, in get_connectivity
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -     return self.session.connectivity(data)
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/neuro_san/session/http_service_agent_session.py", line 71, in connectivity
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -     raise ValueError(self.help_message(path)) from exc
+2026-09-01 13:13:46 IST | ERROR    | nsflow:_log:819 - nsflow - ValueError: 
+2026-09-01 13:13:46 IST | DEBUG    | nsflow:_log:825 - nsflow -         Some basic suggestions to help debug connectivity issues:
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         1. Ensure the server is running and reachable:
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            ping <server_address>
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            curl -v <server_url>
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         2. Check network issues:
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            traceroute <server_address>  # Linux/macOS
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            tracert <server_address>  # Windows
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         3. Ensure you are using correct protocol (http/https) and port number;
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         4. Run service health check:
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            curl <server_url:server_port>
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         5. Try testing with increased timeout;
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         6. Did you misspell the agent and/or method name in your http://localhost:8080/api/v1/experimental/six_thinking_hats/connectivity request path?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         7. If working with a local docker container:
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            7.1 Does your http port EXPOSEd in the Dockerfile match your value for AGENT_HTTP_PORT?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            7.2 Did you add a -p <server_port>:<server_port> to your docker run command line to map container port(s)
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -                to your local ones?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         8. Is the agent turned on in your manifest.hocon?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         9. If you are attempting to use https, know that the default server configurations do not
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            provide any of the necessary certificates for this to work and any certs used will
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            need to be well known.  If you're unfamiliar with this process, it's a big deal.
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            Try regular http instead.
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         10. Is the server your are attempting to reach running with an AGENT_AUTHORIZER?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -             If so, have the administrator for the server check its authorization
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -             policy/database to be sure the your user has the correct permissions for the network.
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:46 - root - INFO - Using thinking file: /Users/zeroniz/Github/neuro-san-studio/config/logs/agent_thinking.txt
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:46 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/config/logs/thinking_dir
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:46 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/experimental/six_thinking_hats/http
+2026-09-01 13:13:46 IST | ERROR    | nsflow:_log:819 - nsflow - 2026-09-01 13:13:46 - root - ERROR - Failed to retrieve connectivity info: 
+2026-09-01 13:13:46 IST | DEBUG    | nsflow:_log:825 - nsflow -         Some basic suggestions to help debug connectivity issues:
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         1. Ensure the server is running and reachable:
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            ping <server_address>
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            curl -v <server_url>
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         2. Check network issues:
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            traceroute <server_address>  # Linux/macOS
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            tracert <server_address>  # Windows
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         3. Ensure you are using correct protocol (http/https) and port number;
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         4. Run service health check:
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            curl <server_url:server_port>
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         5. Try testing with increased timeout;
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         6. Did you misspell the agent and/or method name in your http://localhost:8080/api/v1/experimental/six_thinking_hats/connectivity request path?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         7. If working with a local docker container:
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            7.1 Does your http port EXPOSEd in the Dockerfile match your value for AGENT_HTTP_PORT?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            7.2 Did you add a -p <server_port>:<server_port> to your docker run command line to map container port(s)
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -                to your local ones?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         8. Is the agent turned on in your manifest.hocon?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         9. If you are attempting to use https, know that the default server configurations do not
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            provide any of the necessary certificates for this to work and any certs used will
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            need to be well known.  If you're unfamiliar with this process, it's a big deal.
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            Try regular http instead.
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         10. Is the server your are attempting to reach running with an AGENT_AUTHORIZER?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -             If so, have the administrator for the server check its authorization
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -             policy/database to be sure the your user has the correct permissions for the network.
+2026-09-01 13:13:46 IST | ERROR    | nsflow:_log:819 - nsflow - Traceback (most recent call last):
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/neuro_san/session/http_service_agent_session.py", line 68, in connectivity
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -     result_dict = json.loads(response.text)
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/__init__.py", line 346, in loads
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -     return _default_decoder.decode(s)
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/decoder.py", line 337, in decode
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -     obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/json/decoder.py", line 355, in raw_decode
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -     raise JSONDecodeError("Expecting value", s, err.value) from None
+2026-09-01 13:13:46 IST | ERROR    | nsflow:_log:819 - nsflow - json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - The above exception was the direct cause of the following exception:
+2026-09-01 13:13:46 IST | ERROR    | nsflow:_log:819 - nsflow - Traceback (most recent call last):
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/backend/api/v1/agent_flows.py", line 49, in get_agent_network
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -     result = ns_utils.get_connectivity()
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/nsflow/backend/utils/agentutils/ns_websocket_utils.py", line 249, in get_connectivity
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -     return self.session.connectivity(data)
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -   File "/Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/neuro_san/session/http_service_agent_session.py", line 71, in connectivity
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -     raise ValueError(self.help_message(path)) from exc
+2026-09-01 13:13:46 IST | ERROR    | nsflow:_log:819 - nsflow - ValueError: 
+2026-09-01 13:13:46 IST | DEBUG    | nsflow:_log:825 - nsflow -         Some basic suggestions to help debug connectivity issues:
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         1. Ensure the server is running and reachable:
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            ping <server_address>
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            curl -v <server_url>
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         2. Check network issues:
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            traceroute <server_address>  # Linux/macOS
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            tracert <server_address>  # Windows
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         3. Ensure you are using correct protocol (http/https) and port number;
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         4. Run service health check:
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            curl <server_url:server_port>
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         5. Try testing with increased timeout;
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         6. Did you misspell the agent and/or method name in your http://localhost:8080/api/v1/experimental/six_thinking_hats/connectivity request path?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         7. If working with a local docker container:
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            7.1 Does your http port EXPOSEd in the Dockerfile match your value for AGENT_HTTP_PORT?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            7.2 Did you add a -p <server_port>:<server_port> to your docker run command line to map container port(s)
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -                to your local ones?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         8. Is the agent turned on in your manifest.hocon?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         9. If you are attempting to use https, know that the default server configurations do not
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            provide any of the necessary certificates for this to work and any certs used will
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            need to be well known.  If you're unfamiliar with this process, it's a big deal.
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -            Try regular http instead.
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -         10. Is the server your are attempting to reach running with an AGENT_AUTHORIZER?
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -             If so, have the administrator for the server check its authorization
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow -             policy/database to be sure the your user has the correct permissions for the network.
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:46 - experimental/six_thinking_hats - INFO - WebSocket chat client disconnected: session_1788248625489_0da1250f0f80eb
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53421 - "WebSocket /api/v1/ws/logs/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:46 - experimental/six_thinking_hats - INFO - New logs client connected
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53423 - "WebSocket /api/v1/ws/logs/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:46 - root - INFO - Using thinking file: /Users/zeroniz/Github/neuro-san-studio/config/logs/agent_thinking.txt
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:46 - root - INFO - Using thinking dir: /Users/zeroniz/Github/neuro-san-studio/config/logs/thinking_dir
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:46 - root - INFO - Created agent session for agent: http://localhost:8080/api/v1/experimental/six_thinking_hats/http
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53426 - "WebSocket /api/v1/ws/chat/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:46 - experimental/six_thinking_hats - INFO - Chat client session_1788248625489_0da1250f0f80eb connected to agent: experimental/six_thinking_hats
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53427 - "WebSocket /api/v1/ws/internalchat/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:46 - experimental/six_thinking_hats - INFO - Internal chat connected: experimental/six_thinking_hats
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53428 - "WebSocket /api/v1/ws/slydata/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53429 - "WebSocket /api/v1/ws/progress/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - 2026-09-01 13:13:46 - httpx - INFO - HTTP Request: GET http://localhost:8080/api/v1/list "HTTP/1.1 200 OK"
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     127.0.0.1:53433 - "WebSocket /api/v1/ws/sustainability/experimental/six_thinking_hats/session_1788248625489_0da1250f0f80eb" [accepted]
+2026-09-01 13:13:46 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     connection open
+2026-09-01 13:18:04 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: Cleaning up plugin: ProcessLogBridgePlugin Plugin
+2026-09-01 13:18:04 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [ProcessLogBridgePlugin] Cleaning up
+2026-09-01 13:18:04 IST | INFO     | NeuroSan:_log:823 - NeuroSan:HttpServer: [ProcessLogBridgePlugin] Cleanup complete
+2026-09-01 13:18:05 IST | INFO     | NeuroSanRunner:signal_handler:295 - Running cleanup for plugin: ProcessLogBridgePlugin Plugin
+2026-09-01 13:18:05 IST | INFO     | ProcessLogBridgePlugin:cleanup:87 - [ProcessLogBridgePlugin] Cleaning up
+2026-09-01 13:18:05 IST | INFO     | ProcessLogBridgePlugin:cleanup:89 - [ProcessLogBridgePlugin] Cleanup complete

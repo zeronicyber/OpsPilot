@@ -1,0 +1,7 @@
+2026-09-11 03:13:50 IST | INFO     | ProcessLogBridge:_ensure_root_configured:229 - Runner logging initialized (rich console enabled)
+2026-09-11 03:13:51 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Will watch for changes in these directories: ['/Users/zeroniz/Github/neuro-san-studio']
+2026-09-11 03:13:51 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Uvicorn running on http://localhost:4173 (Press CTRL+C to quit)
+2026-09-11 03:13:51 IST | INFO     | nsflow:_log:823 - nsflow - INFO:     Started reloader process [15573] using StatReload
+2026-09-11 03:13:55 IST | INFO     | NeuroSanRunner:signal_handler:303 - Running cleanup for plugin: ProcessLogBridgePlugin Plugin
+2026-09-11 03:13:55 IST | INFO     | ProcessLogBridgePlugin:cleanup:87 - [ProcessLogBridgePlugin] Cleaning up
+2026-09-11 03:13:55 IST | INFO     | ProcessLogBridgePlugin:cleanup:89 - [ProcessLogBridgePlugin] Cleanup complete

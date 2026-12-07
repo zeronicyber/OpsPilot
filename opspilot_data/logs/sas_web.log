@@ -1,0 +1,80 @@
+2026-09-05 03:00:01 INFO [sas-web-01] [health] user=svc_monitor load_balancer=lb-sasweb-01 GET=/SASLogon status=200 response_ms=180
+2026-09-05 03:00:04 INFO [sas-web-02] [health] user=svc_monitor load_balancer=lb-sasweb-01 GET=/SASLogon status=200 response_ms=190
+2026-09-05 03:01:08 INFO [lb-sasweb-01] [routing] user=svc_monitor nodes=sas-web-01,sas-web-02 pool_healthy=2
+2026-09-05 03:02:12 INFO [sas-web-01] [auth] user=analyst01 load_balancer=lb-sasweb-01 GET=/SASLogon status=200 response_ms=210
+2026-09-05 03:03:19 WARN [sas-web-01] [http] incident=INC008380901 user=analyst07 web_node=sas-web-01 load_balancer=lb-sasweb-01 response_ms=850
+2026-09-05 03:04:25 WARN [sas-web-02] [http] incident=INC008380901 user=analyst08 web_node=sas-web-02 load_balancer=lb-sasweb-01 response_ms=1400
+2026-09-05 03:05:31 WARN [sas-web-01] [threadpool] incident=INC008380901 user=svc_web web_node=sas-web-01 active_threads=370 max_threads=400
+2026-09-05 03:06:37 WARN [sas-web-02] [threadpool] incident=INC008380901 user=svc_web web_node=sas-web-02 active_threads=382 max_threads=400
+2026-09-05 03:07:42 ERROR [sas-web-01] [http] incident=INC008380901 user=analyst07 web_node=sas-web-01 load_balancer=lb-sasweb-01 GET=/SASLogon status=503 response_ms=30000
+2026-09-05 03:07:44 ERROR [sas-web-02] [backend] incident=INC008380901 user=analyst08 web_node=sas-web-02 backend_unavailable status=503
+2026-09-05 03:07:47 ERROR [lb-sasweb-01] [routing] incident=INC008380901 user=svc_proxy load_balancer=lb-sasweb-01 connection_pool_exhausted active=800 max=800
+2026-09-05 03:08:02 WARN [sas-web-01] [http] incident=INC008380901 user=analyst09 web_node=sas-web-01 GET=/SASLogon status=503 retry=1
+2026-09-05 03:08:17 INFO [ops-bastion-01] [incident] incident=INC008380901 user=oncall_klee detection=login_page_503
+2026-09-05 03:08:32 INFO [ops-bastion-01] [incident] incident=INC008380901 user=oncall_klee affected_nodes=sas-web-01,sas-web-02
+2026-09-05 03:08:47 WARN [sas-web-01] [threadpool] incident=INC008380901 user=svc_web web_node=sas-web-01 queue_depth=94
+2026-09-05 03:09:02 WARN [sas-web-02] [threadpool] incident=INC008380901 user=svc_web web_node=sas-web-02 queue_depth=101
+2026-09-05 03:09:17 ERROR [sas-web-01] [backend] incident=INC008380901 user=analyst10 web_node=sas-web-01 backend_connect_timeout_ms=30000
+2026-09-05 03:09:32 ERROR [sas-web-02] [http] incident=INC008380901 user=analyst11 web_node=sas-web-02 GET=/SASLogon status=503
+2026-09-05 03:09:47 INFO [ops-bastion-01] [investigation] incident=INC008380901 user=oncall_klee checking_web_node_pool
+2026-09-05 03:10:02 WARN [lb-sasweb-01] [routing] incident=INC008380901 user=svc_proxy healthy_nodes=0 pool_size=2
+2026-09-05 03:10:17 ERROR [sas-web-01] [backend] incident=INC008380901 user=svc_web web_node=sas-web-01 servlet_threads_exhausted
+2026-09-05 03:10:32 ERROR [sas-web-02] [backend] incident=INC008380901 user=svc_web web_node=sas-web-02 servlet_threads_exhausted
+2026-09-05 03:10:47 INFO [ops-bastion-01] [investigation] incident=INC008380901 user=oncall_klee root_cause=backend_web_node_pool_exhausted
+2026-09-05 03:11:02 WARN [lb-sasweb-01] [routing] incident=INC008380901 user=svc_proxy queued_connections=412
+2026-09-05 03:11:17 INFO [ops-bastion-01] [change] incident=INC008380901 user=oncall_klee change=CHG005104_add_web_nodes
+2026-09-05 03:11:32 INFO [sas-web-03] [service] incident=INC008380901 user=svc_web web_node=sas-web-03 provisioning_started
+2026-09-05 03:11:47 INFO [sas-web-04] [service] incident=INC008380901 user=svc_web web_node=sas-web-04 provisioning_started
+2026-09-05 03:12:02 INFO [sas-web-03] [health] incident=INC008380901 user=svc_monitor web_node=sas-web-03 readiness=passed
+2026-09-05 03:12:17 INFO [sas-web-04] [health] incident=INC008380901 user=svc_monitor web_node=sas-web-04 readiness=passed
+2026-09-05 03:12:32 INFO [lb-sasweb-01] [routing] incident=INC008380901 user=svc_proxy nodes=4 pool_capacity=1600
+2026-09-05 03:12:47 INFO [lb-sasweb-01] [routing] incident=INC008380901 user=svc_proxy rebalancing_started
+2026-09-05 03:13:02 WARN [sas-web-01] [threadpool] incident=INC008380901 user=svc_web web_node=sas-web-01 active_threads=395
+2026-09-05 03:13:17 WARN [sas-web-02] [threadpool] incident=INC008380901 user=svc_web web_node=sas-web-02 active_threads=398
+2026-09-05 03:13:32 INFO [lb-sasweb-01] [routing] incident=INC008380901 user=svc_proxy load_balancer_rebalanced=true
+2026-09-05 03:13:47 INFO [sas-web-03] [http] incident=INC008380901 user=analyst07 web_node=sas-web-03 GET=/SASLogon status=200 response_ms=1100
+2026-09-05 03:14:02 INFO [sas-web-04] [http] incident=INC008380901 user=analyst08 web_node=sas-web-04 GET=/SASLogon status=200 response_ms=980
+2026-09-05 03:14:17 INFO [sas-web-01] [health] incident=INC008380901 user=svc_monitor web_node=sas-web-01 status=200 response_ms=700
+2026-09-05 03:14:32 INFO [sas-web-02] [health] incident=INC008380901 user=svc_monitor web_node=sas-web-02 status=200 response_ms=720
+2026-09-05 03:14:47 INFO [ops-bastion-01] [incident] incident=INC008380901 user=oncall_klee additional_nodes_added=sas-web-03,sas-web-04
+2026-09-05 03:15:02 INFO [lb-sasweb-01] [routing] incident=INC008380901 user=svc_proxy connection_pool=42% active=336
+2026-09-05 03:15:17 WARN [sas-web-01] [http] incident=INC008380901 user=analyst12 web_node=sas-web-01 response_ms=1600 residual_latency
+2026-09-05 03:15:32 INFO [sas-web-03] [auth] incident=INC008380901 user=analyst12 web_node=sas-web-03 login_success=true status=200
+2026-09-05 03:15:47 INFO [ops-bastion-01] [incident] incident=INC008380901 user=oncall_klee health_checks_restored=true
+2026-09-05 03:16:02 INFO [sas-web-04] [auth] incident=INC008380901 user=analyst13 web_node=sas-web-04 login_success=true status=200
+2026-09-05 03:16:17 INFO [lb-sasweb-01] [routing] incident=INC008380901 user=svc_proxy response_ms=240
+2026-09-05 03:16:32 INFO [sas-web-01] [threadpool] incident=INC008380901 user=svc_monitor active_threads=210 max_threads=400
+2026-09-05 03:16:47 INFO [sas-web-02] [threadpool] incident=INC008380901 user=svc_monitor active_threads=198 max_threads=400
+2026-09-05 03:17:02 INFO [ops-bastion-01] [incident] incident=INC008380901 user=oncall_klee status=Monitoring
+2026-09-05 03:17:17 INFO [sas-web-03] [http] incident=INC008380901 user=svc_monitor status_5xx=0 response_ms=210
+2026-09-05 03:17:32 INFO [sas-web-04] [http] incident=INC008380901 user=svc_monitor status_5xx=0 response_ms=220
+2026-09-05 03:17:47 INFO [ops-bastion-01] [incident] incident=INC008380901 user=oncall_klee recovery=login_page_available
+2026-09-05 03:18:02 INFO [lb-sasweb-01] [routing] incident=INC008380901 user=svc_monitor pool_healthy=4
+2026-09-05 03:18:17 INFO [sas-web-01] [auth] incident=INC008380901 user=analyst14 web_node=sas-web-01 status=200
+2026-09-05 03:18:32 INFO [sas-web-02] [auth] incident=INC008380901 user=analyst15 web_node=sas-web-02 status=200
+2026-09-05 03:18:47 INFO [ops-bastion-01] [incident] incident=INC008380901 user=oncall_klee root_cause_confirmed=pool_exhaustion
+2026-09-05 03:19:02 INFO [lb-sasweb-01] [routing] incident=INC008380901 user=svc_monitor rebalance_stable=true
+2026-09-05 03:19:17 INFO [sas-web-03] [health] incident=INC008380901 user=svc_monitor response_ms=180 status=200
+2026-09-05 03:19:32 INFO [sas-web-04] [health] incident=INC008380901 user=svc_monitor response_ms=175 status=200
+2026-09-05 03:19:47 INFO [ops-bastion-01] [incident] incident=INC008380901 user=oncall_klee incident_resolved=true
+2026-09-05 03:20:02 INFO [sas-web-01] [threadpool] incident=INC008380901 user=svc_monitor utilization=52%
+2026-09-05 03:20:17 INFO [sas-web-02] [threadpool] incident=INC008380901 user=svc_monitor utilization=49%
+2026-09-05 03:20:32 INFO [ops-bastion-01] [incident] incident=INC008380901 user=oncall_klee resolution_recommendation=autoscale_at_75_percent
+2026-09-05 03:20:47 INFO [lb-sasweb-01] [routing] incident=INC008380901 user=svc_monitor status_503=0
+2026-09-05 03:21:02 INFO [ops-bastion-01] [incident] incident=INC008380901 user=oncall_klee recovery_verification=complete
+2026-09-05 03:21:17 INFO [sas-web-03] [http] incident=INC008380901 user=svc_monitor GET=/SASLogon status=200 response_ms=190
+2026-09-05 03:21:32 INFO [sas-web-04] [http] incident=INC008380901 user=svc_monitor GET=/SASLogon status=200 response_ms=185
+2026-09-05 03:21:47 INFO [ops-bastion-01] [incident] incident=INC008380901 user=oncall_klee evidence_archived=true
+2026-09-05 03:22:02 INFO [lb-sasweb-01] [health] incident=INC008380901 user=svc_monitor health_checks=4_of_4
+2026-09-05 03:22:17 INFO [ops-bastion-01] [incident] incident=INC008380901 user=oncall_klee monitoring_handoff=complete
+2026-09-05 03:22:32 INFO [sas-web-01] [http] incident=INC008380901 user=svc_monitor error_rate=0%
+2026-09-05 03:22:47 INFO [sas-web-02] [http] incident=INC008380901 user=svc_monitor error_rate=0%
+2026-09-05 03:23:02 INFO [ops-bastion-01] [incident] incident=INC008380901 user=oncall_klee final_status=Resolved
+2026-09-05 03:23:17 INFO [lb-sasweb-01] [routing] incident=INC008380901 user=svc_monitor connection_pool=38%
+2026-09-05 03:23:32 INFO [ops-bastion-01] [incident] incident=INC008380901 user=oncall_klee no_regression_detected
+2026-09-05 03:23:47 INFO [sas-web-03] [health] incident=INC008380901 user=svc_monitor status=200 response_ms=180
+2026-09-05 03:24:02 INFO [sas-web-04] [health] incident=INC008380901 user=svc_monitor status=200 response_ms=175
+2026-09-05 03:24:17 INFO [lb-sasweb-01] [routing] incident=INC008380901 user=svc_monitor pool_healthy=4 connection_pool=35%
+2026-09-05 03:24:32 INFO [ops-bastion-01] [incident] incident=INC008380901 user=oncall_klee postmortem_ticket=PM005105
+2026-09-05 03:24:47 INFO [sas-web-01] [http] incident=INC008380901 user=svc_monitor GET=/SASLogon status=200 response_ms=185
+2026-09-05 03:25:02 INFO [ops-bastion-01] [incident] incident=INC008380901 user=oncall_klee monitoring_handoff=complete

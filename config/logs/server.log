@@ -1,0 +1,36 @@
+Loading plugin: ProcessLogBridgePlugin from module: neuro_san_studio.plugins.log_bridge.process_log_bridge_plugin
+Loaded plugin: ProcessLogBridgePlugin Plugin
+Initializing plugin: ProcessLogBridgePlugin Plugin
+[ProcessLogBridgePlugin] Initializing (PID=8710)
+[ProcessLogBridgePlugin] Initialized (PID=8710)
+Manifest file /Users/zeroniz/Github/neuro-san-studio/config/registries/manifest.hocon did not exist or was essentially empty.
+Reading /Users/zeroniz/Github/neuro-san-studio/venv/lib/python3.12/site-packages/neuro_san/deploy/logging.hocon
+GIL state at server startup:  standard CPython build (GIL always enabled). CPython 3.12.0.  PYTHON_GIL=unset
+{"message": "Using Authorizer: neuro_san.service.authorization.null.always_yes_authorizer.AlwaysYesAuthorizer", "user_id": "None", "Timestamp": "2026-09-01T13:13:38.854341", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+>>>>>>>>>>>> Enabling MCP service...
+{"message": "Starting 1 worker processes (worker_id=0, pid=8710)", "user_id": "None", "Timestamp": "2026-09-01T13:13:38.860937", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+{"message": "HTTP server is running 1 instances on port 8080 with backlog 128", "user_id": "None", "Timestamp": "2026-09-01T13:13:38.863638", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+{"message": "HTTP server idle connections timeout: 3600 seconds", "user_id": "None", "Timestamp": "2026-09-01T13:13:38.863694", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+{"message": "HTTP server is shutting down after 1070683 requests", "user_id": "None", "Timestamp": "2026-09-01T13:13:38.863734", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+{"message": "MCP server is running protocol 2025-06-18", "user_id": "None", "Timestamp": "2026-09-01T13:13:38.863771", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+{"message": "Starting StorageWatcher with 5 seconds period", "user_id": "None", "Timestamp": "2026-09-01T13:13:38.863805", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+{"message": "Starting RegistryStorageUpdater for ['/Users/zeroniz/Github/neuro-san-studio/config/registries/manifest.hocon'] with 5 seconds period", "user_id": "None", "Timestamp": "2026-09-01T13:13:38.863837", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+{"message": "Failed to start StorageWatcher: [Errno 2] No such file or directory: '/Users/zeroniz/Github/neuro-san-studio/config/registries'", "user_id": "None", "Timestamp": "2026-09-01T13:13:38.863976", "source": "HttpServer", "message_type": "Error", "request_id": "None"}
+{"message": "Starting TempNetworkStorageUpdater", "user_id": "None", "Timestamp": "2026-09-01T13:13:38.864018", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+{"message": "Waiting for new queues to be added for processing", "user_id": "None", "Timestamp": "2026-09-01T13:13:38.864688", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+{"message": "Starting EventWorkMonitor with 0.500000 seconds period", "user_id": "None", "Timestamp": "2026-09-01T13:13:38.865055", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+{"message": "Starting PeriodicEventInitiator with 1.000000 seconds period", "user_id": "None", "Timestamp": "2026-09-01T13:13:38.865256", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+{"message": "Found 0 periodic agent interactions", "user_id": "None", "Timestamp": "2026-09-01T13:13:38.866112", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+{"message": "HealthProbeServer started on port 8081", "user_id": "None", "Timestamp": "2026-09-01T13:13:38.866417", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+{"message": "error: Invalid request path /api/v1/experimental/six_thinking_hats/connectivity", "user_id": "zeroniz", "Timestamp": "2026-09-01T13:13:45.838232", "source": "HttpServer", "message_type": "Error", "request_id": "request-1"}
+{"message": "[0] 404 GET /api/v1/experimental/six_thinking_hats/connectivity (::1) 1.71ms", "user_id": "zeroniz", "Timestamp": "2026-09-01T13:13:45.838557", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+{"message": "error: Invalid request path /api/v1/experimental/six_thinking_hats/connectivity", "user_id": "zeroniz", "Timestamp": "2026-09-01T13:13:46.162287", "source": "HttpServer", "message_type": "Error", "request_id": "request-2"}
+{"message": "[0] 404 GET /api/v1/experimental/six_thinking_hats/connectivity (::1) 1.49ms", "user_id": "zeroniz", "Timestamp": "2026-09-01T13:13:46.162561", "source": "HttpServer", "message_type": "Other", "request_id": "request-2"}
+{"message": "error: Invalid request path /api/v1/experimental/six_thinking_hats/connectivity", "user_id": "zeroniz", "Timestamp": "2026-09-01T13:13:46.170768", "source": "HttpServer", "message_type": "Error", "request_id": "request-3"}
+{"message": "[0] 404 GET /api/v1/experimental/six_thinking_hats/connectivity (::1) 1.09ms", "user_id": "zeroniz", "Timestamp": "2026-09-01T13:13:46.170934", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+{"message": "[0] Start /api/v1/list", "user_id": "None", "Timestamp": "2026-09-01T13:13:46.185401", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+{"message": "[0] 200 GET /api/v1/list (::1) 1.27ms", "user_id": "None", "Timestamp": "2026-09-01T13:13:46.185782", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+{"message": "[0] Finish /api/v1/list", "user_id": "None", "Timestamp": "2026-09-01T13:13:46.185844", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+{"message": "Cleaning up plugin: ProcessLogBridgePlugin Plugin", "user_id": "None", "Timestamp": "2026-09-01T13:18:04.599242", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+{"message": "[ProcessLogBridgePlugin] Cleaning up", "user_id": "None", "Timestamp": "2026-09-01T13:18:04.599477", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+{"message": "[ProcessLogBridgePlugin] Cleanup complete", "user_id": "None", "Timestamp": "2026-09-01T13:18:04.599529", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
