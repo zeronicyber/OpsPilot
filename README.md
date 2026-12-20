@@ -1,5 +1,13 @@
 # OpsPilot: AI Incident War Room
 
+> **Top 10 - Neuro SAN Studio Hackathon** | Developed as an individual contributor. [LinkedIn announcement](https://www.linkedin.com/feed/update/urn:li:activity:7540321713998213120/)
+
+## Hackathon Result
+
+OpsPilot placed in the **Top 10 at the Neuro SAN Studio Hackathon**. It was developed as an individual-contributor entry.
+
+The design principle behind OpsPilot is simple: **agents can reason, but deterministic tools must verify.**
+
 ## Overview
 
 OpsPilot is a Neuro SAN Studio demonstration of a multi-agent incident investigation workflow. It uses synthetic local incidents, logs, and knowledge articles to collect evidence, correlate a runbook, structure recovery actions, review grounding, and prepare a stakeholder summary.
